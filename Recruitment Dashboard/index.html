@@ -11,7 +11,6 @@
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/github.min.css" />
     
       <script>
-        // Current page data
         var mkdocs_page_name = "Recruitment Dashboard";
         var mkdocs_page_input_path = "Recruitment Dashboard.md";
         var mkdocs_page_url = null;
@@ -38,6 +37,10 @@
 
       <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
               <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Dashboard%20Index/index.html">Welcome to the ESRBI Online Dashboard Guide</a>
+                </li>
+              </ul>
+              <ul>
                 <li class="toctree-l1"><a class="reference internal" href="../Absence%20Analysis%20Dashboard/index.html">Absence Analysis Dashboard</a>
                 </li>
               </ul>
@@ -50,11 +53,11 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Appraisals%20and%20PMP%20Dashboard/index.html">Appraisals and PMP Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../Appraisals%20and%20PMP%20Dashboard/index.html">Appraisals and PMP Dashboard</a>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Assignment%20Changes%20Dashboard/index.html">Assignment Changes Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../Assignment%20Changes%20Dashboard/index.html">Assignment Changes Dashboard</a>
                 </li>
               </ul>
               <ul>
@@ -62,7 +65,7 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Care%20Certificate%20Dashboard/index.html">Care Certificate Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../Care%20Certificate%20Dashboard/index.html">Care Certificate Dashboard</a>
                 </li>
               </ul>
               <ul>
@@ -82,10 +85,6 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1"><a class="reference internal" href="../Dashboard%20Index/index.html">Welcome to the ESRBI Online Dashboard Guide</a>
-                </li>
-              </ul>
-              <ul>
                 <li class="toctree-l1"><a class="reference internal" href="../Data%20Quality%20Dashboard/index.html">Data Quality Dashboard</a>
                 </li>
               </ul>
@@ -94,7 +93,7 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Education%20and%20Learning%20Dashboard/index.html">Education and Learning Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../Education%20and%20Learning%20Dashboard/index.html">Education and Learning Dashboard</a>
                 </li>
               </ul>
               <ul>
@@ -134,7 +133,7 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../National%20Returns%20Dashboard/index.html">National Returns Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../National%20Returns%20Dashboard/index.html">National Returns Dashboard</a>
                 </li>
               </ul>
               <ul>
@@ -166,7 +165,7 @@
                 </li>
               </ul>
               <ul class="current">
-                    <li class="toctree-l1 current"><a class="reference internal current" href="index.html">Recruitment Dashboard</a>
+                <li class="toctree-l1 current"><a class="reference internal current" href="index.html">Recruitment Dashboard</a>
     <ul class="current">
     <li class="toctree-l2"><a class="reference internal" href="#recruitment-monitoring">Recruitment Monitoring</a>
     </li>
@@ -175,6 +174,8 @@
     <li class="toctree-l3"><a class="reference internal" href="#applicants">Applicants</a>
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#applicants-at-assignment-status-for-greater-than-x-days">Applicants at Assignment Status for greater than X Days</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#here">here.</a>
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#days-taken-to-assignment-status-from-vacancy-creation">Days Taken to Assignment Status From Vacancy Creation</a>
     </li>
@@ -226,19 +227,51 @@
     </li>
         </ul>
     </li>
+    <li class="toctree-l2"><a class="reference internal" href="#employee-data-quality">Employee Data Quality</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#csd-omp-or-osp-is-null">CSD, OMP or OSP is Null</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#applicant-data-quality">Applicant Data Quality</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#applicants-with-multiple-applicant-numbers">Applicants with multiple applicant numbers</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#applicant-is-indicated-to-be-80-years-old-or-greater">Applicant is indicated to be 80 years old or greater</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#applicants-without-an-update-to-their-record-in-the-last-12-months">Applicants without an update to their record in the last 12 months</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#national-insurance-number-should-not-be-made-up-of-the-applicant-s-date-of-birth">National Insurance Number should not be made up of the Applicant&#x27;s Date of Birth</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#national-insurance-number-should-not-contain-non-random-numeric-strings-or-have-a-null-value">National Insurance Number should not contain non-random, numeric strings, or have a Null Value</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#recruitment-source-should-not-be-null">Recruitment Source should not be Null</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#date-of-birth-should-not-be-null">Date of Birth should not be Null</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#disability-should-not-be-null">Disability should not be Null</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#ethnic-origin-should-not-be-null">Ethnic Origin should not be Null</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#nationality-should-not-be-null">Nationality should not be Null</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#nhs-org-source-should-not-be-null-if-recruitment-source-is-the-nhs">NHS Org (Source) should not be Null if Recruitment Source is the NHS</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#sexual-orientation-should-not-be-null">Sexual Orientation should not be Null</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#religious-belief-should-not-be-null">Religious Belief should not be Null</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#missing-information">Missing Information</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#missing-equality-and-diversity-information">Missing Equality and Diversity Information</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#missing-information-1">Missing Information</a>
+    </li>
+        </ul>
+    </li>
     </ul>
-                    </li>
-                </ul>
-              <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Staff%20Movements%20Dashboard/index.html">Staff Movements Dashboard</a>
-                </li>
-              </ul>
-              <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Staff%20Movements%20Monitoring%20Dashboard/index.html">Staff Movements Monitoring Dashboard</a>
-                </li>
-              </ul>
-              <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Staff%20Requirements%20Dashboard/index.html">Staff Requirements Dashboard</a>
                 </li>
               </ul>
               <ul>
@@ -246,7 +279,23 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Travel%20And%20Subsistence%20Dashboard/index.html">Travel And Subsistence Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../Staff%20Movements%20Dashboard/index.html">Staff Movements Dashboard</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Staff%20Movements%20Dashboard%20-%20Bank%20Adjusted/index.html">Staff Movements Dashboard - Bank Adjusted</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Staff%20Movements%20Monitoring%20Dashboard/index.html">Staff Movements Monitoring Dashboard</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Staff%20Requirements%20Dashboard/index.html">Staff Requirements Dashboard</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Travel%20And%20Subsistence%20Dashboard/index.html">Travel And Subsistence Dashboard</a>
                 </li>
               </ul>
               <ul>
@@ -258,11 +307,15 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Workforce%20Information%20Verifier%20Dashboard/index.html">Workforce Information Verifier Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../Workforce%20Information%20Verifier%20Dashboard/index.html">Workforce Information Verifier Dashboard</a>
                 </li>
               </ul>
               <ul>
                 <li class="toctree-l1"><a class="reference internal" href="../Workforce%20Profile%20Dashboard/index.html">Workforce Profile Dashboard</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Standard%20%28Non-BI%29%20Reports%20Guide/index.html">Standard (Non-BI) Reports Guide</a>
                 </li>
               </ul>
       </div>
@@ -289,10 +342,10 @@
             <div class="section" itemprop="articleBody">
               
 <h1 id="recruitment-dashboard">Recruitment Dashboard</h1>
-<p>Description</p>
-<p>This dashboard is designed to provide the user with intelligence around
-Recruitment and the Mandatory Employment Checklist data held within ESR.</p>
-<p>Allocation</p>
+<div class="pdf-meta-bar"><strong>ESR-NHS0236</strong> &middot; Version 22.0 &middot; Last Updated: January 2026 &middot; <a href="../PDFs/ESR-NHS0236%20-%20Guide%20to%20ESRBI%20Recruitment%20Dashboard.pdf" target="_blank" rel="noopener">Open Source PDF</a></div>
+<p class="pdf-section-label">Description</p>
+<p>This dashboard is designed to provide the user with intelligence around Recruitment and the Mandatory Employment Checklist data held within ESR.</p>
+<p class="pdf-section-label">Allocation</p>
 <p>This dashboard is available to the following URPs:</p>
 <p>XXX BI Administration</p>
 <p>XXX HR Administration</p>
@@ -300,7 +353,7 @@ Recruitment and the Mandatory Employment Checklist data held within ESR.</p>
 <p>XXX HR Management</p>
 <p>XXX Recruitment &amp; Applicant Enrolment Administration</p>
 <p>XXX Recruitment &amp; Applicant Enrolment Administration (With RA)</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Organisation(s)</p>
 <p>Staff Group(s)</p>
 <p>Assignment Category</p>
@@ -309,99 +362,90 @@ Recruitment and the Mandatory Employment Checklist data held within ESR.</p>
 <p>Vacancy Name</p>
 <p>Location</p>
 <h3 id="recruitment-monitoring">Recruitment Monitoring</h3>
-<p>Description</p>
-<p>The Recruitment Monitoring analysis provides users with summary and
-detailed recruitment monitoring information on enquiries, applicants,
-shortlisted applicants, offers sent out and the numbers of acceptance
-and declines. The grouping is defined by the assignment status and is
-shown below:</p>
+<p class="pdf-section-label">Description</p>
+<p>The Recruitment Monitoring analysis provides users with summary and detailed recruitment monitoring information on enquiries, applicants, shortlisted applicants, offers sent out and the numbers of acceptance and declines. The grouping is defined by the assignment status and is shown below:</p>
 <p>Enquiries: Application Pack Requested</p>
 <p>Applicants: Application Pack Returned</p>
 <p>Shortlisted: Shortlisted 1st Interview, Shortlisted 2nd Interview</p>
 <p>Offered: Offered Post Conditional, Offered Post Unconditional</p>
 <p>Appointed: Offer Accepted</p>
 <p>Declined: Offer Declined</p>
-<p>Users are able to click within the Summary Analysis to update the Detail
-Analysis directly below.</p>
-<p>Data Items</p>
+<p>Users are able to click within the Summary Analysis to update the Detail Analysis directly below.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th><strong>Title</strong></th>
-<th><strong>Description</strong></th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Title</td>
+<td>Description</td>
+</tr>
+<tr class="even">
 <td>Applicant Count</td>
 <td>Count of Applicants</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Applicant Name</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Vacancy Name</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Vacancy Description</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Organisation</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Gender</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Marital Status</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Ethnic Group</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Religious Belief</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Sexual Orientation</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Disability</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Staff Group</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Org Level 1-4</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Pay Scale</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Occupation Code</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>DBS Disclosure Type</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>View Selectors</p>
+</tbody></table>
+<p class="pdf-section-label">View Selectors</p>
 <p>Bar Graph (default); Table</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Gender</p>
 <p>Marital Status</p>
 <p>Ethnic Group</p>
@@ -410,15 +454,12 @@ Analysis directly below.</p>
 <p>Pay Scale</p>
 <p>Occupation Code</p>
 <p>DBS Disclosure Type</p>
-<p>Example Screenshot</p>
-<p><img src="../31/media/image1.png" style="width:5.15454in;height:4.67708in" /></p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_001.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:494px;height:auto;" /></p>
 <h2 id="applicants-tab">Applicants Tab</h2>
-<p>Description</p>
-<p>This tab of the Recruitment Dashboard is designed to display a number of
-applicant-related overview analyses to support the user in analysing
-applicant totals and how applicants are progressing along the
-recruitment process.</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Description</p>
+<p>This tab of the Recruitment Dashboard is designed to display a number of applicant-related overview analyses to support the user in analysing applicant totals and how applicants are progressing along the recruitment process.</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Organisation(s)</p>
 <p>Staff Group(s)</p>
 <p>Assignment Category</p>
@@ -428,286 +469,245 @@ recruitment process.</p>
 <p>Vacancy Name</p>
 <p>Applicant Type</p>
 <h3 id="applicants">Applicants</h3>
-<p>Description</p>
-<p>This analysis is designed to show the number of Applicants by Staff
-Group for Open Vacancies. Users are able to open a separate analysis by
-clicking on the Applicant Count which will give details on the
-Applicants making up the total.</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show the number of Applicants by Staff Group for Open Vacancies. Users are able to open a separate analysis by clicking on the Applicant Count which will give details on the Applicants making up the total.</p>
+<p class="pdf-section-label">Data Items</p>
+<p>Staff Group</p>
+<p>Applicant Count</p>
+<p>Vacancy Start Date</p>
+<p>Vacancy Name</p>
+<p class="pdf-section-label">View Selectors</p>
+<p>Bar Graph (default); Table</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_002.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
+<h3 id="applicants-at-assignment-status-for-greater-than-x-days">Applicants at Assignment Status for greater than X Days</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show the number of Applicants that have been at a set Assignment Status for greater than a set number of days. Users should set the Assignment Status and the Number of Days criteria using the available prompts. Applicant Mass Update functionality is available in ESR to help update these records. For more information please see the <a href="http://portal.mhapp.nhs.uk/esrusermanual/html/NAVU625.htm" target="_blank" rel="noopener">ESR User Manual</a></p>
+<h3 id="here">here.</h3>
+<p class="pdf-section-label">Data Items</p>
+<p>Staff Group</p>
+<p>Applicant Count</p>
+<p class="pdf-section-label">View Selectors</p>
+<p>Bar Graph (default); Table</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_003.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
+<h3 id="days-taken-to-assignment-status-from-vacancy-creation">Days Taken to Assignment Status From Vacancy Creation</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis shows the number of days taken for the assignment status of an applicant record to be set to a specific assignment status as defined by the user using the prompt available. A RAG Status is automatically set on the &#x27;Days to Assignment Status&#x27; field, the parameters of this can be controlled using the available prompts. Only Open Applicant Records are included within this analysis.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th>Staff Group</th>
-<th></th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
-<td>Applicant Count</td>
-<td></td>
+<td>Title</td>
+<td>Description</td>
 </tr>
 <tr class="even">
-<td>Vacancy Start Date</td>
-<td></td>
-</tr>
-<tr class="odd">
 <td>Vacancy Name</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>View Selectors</p>
-<p>Bar Graph (default); Table</p>
-<p>Example Screenshot</p>
-<p><img src="../31/media/image2.png" style="width:6.26806in;height:2.77308in" /></p>
-<h3 id="applicants-at-assignment-status-for-greater-than-x-days">Applicants at <em>Assignment Status</em> for greater than <em>X</em> Days</h3>
-<p>Description</p>
-<p>This analysis is designed to show the number of Applicants that have
-been at a set Assignment Status for greater than a set number of days.
-Users should set the Assignment Status and the Number of Days criteria
-using the available prompts. Applicant Mass Update functionality is
-available in ESR to help update these records. For more information
-please see the ESR User Manual
-<a href="http://portal.mhapp.nhs.uk/esrusermanual/html/NAVU625.htm">here</a>.</p>
-<p>Data Items</p>
-<table>
-<thead>
-<tr class="header">
-<th>Staff Group</th>
-<th></th>
-</tr>
-</thead>
-<tbody>
 <tr class="odd">
-<td>Applicant Count</td>
-<td></td>
-</tr>
-</tbody>
-</table>
-
-<p>View Selectors</p>
-<p>Bar Graph (default); Table</p>
-<p>Example Screenshot</p>
-<p><img src="../31/media/image3.png" style="width:6.26806in;height:1.89314in" /></p>
-<h3 id="days-taken-to-assignment-status-from-vacancy-creation">Days Taken to <em>Assignment Status</em> From Vacancy Creation</h3>
-<p>Description</p>
-<p>This analysis shows the number of days taken for the assignment status
-of an applicant record to be set to a specific assignment status as
-defined by the user using the prompt available. A RAG Status is
-automatically set on the 'Days to Assignment Status' field, the
-parameters of this can be controlled using the available prompts. Only
-Open Applicant Records are included within this analysis.</p>
-<p>Data Items</p>
-<table>
-<thead>
-<tr class="header">
-<th><strong>Title</strong></th>
-<th><strong>Description</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Vacancy Name</td>
-<td></td>
-</tr>
-<tr class="even">
 <td>Applicant Title</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Applicant First Name</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Applicant Last Name</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>National Insurance Number</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Hiring Manager Name</td>
 <td></td>
 </tr>
-<tr class="odd">
-<td>Days To <em>Assignment Status</em></td>
-<td>Days Between Vacancy Start Date and Date at which the <em>Assignment Status</em> was set.</td>
+<tr class="even">
+<td>Days To Assignment Status</td>
+<td>Days Between Vacancy Start Date and Date at which the Assignment Status was set.</td>
 </tr>
-</tbody>
-</table>
-
-<p>View Selectors</p>
+</tbody></table>
+<p class="pdf-section-label">View Selectors</p>
 <p>None</p>
-<p>Example Screenshot</p>
-<p><img src="../31/media/image4.png" style="width:6.26806in;height:1.83957in" /></p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_004.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h2 id="vacancies-tab">Vacancies Tab</h2>
-<p>This tab shows the number of Open, Closed or All Vacancies grouped by
-Staff Group. Users are able to limit the date period using the Vacancy
-Start Date Prompt. Summary and Detail views are available, clicking
-within the summary view updates the detail view directly below.</p>
-<p>Results can be limited to Open or Closed or All vacancies using the
-Return only Open / Closed Vacancies prompt.</p>
-<p>Data Items</p>
+<p>This tab shows the number of Open, Closed or All Vacancies grouped by Staff Group. Users are able to limit the date period using the Vacancy Start Date Prompt. Summary and Detail views are available, clicking within the summary view updates the detail view directly below.</p>
+<p>Results can be limited to Open or Closed or All vacancies using the Return only Open / Closed Vacancies prompt.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th><strong>Title</strong></th>
-<th><strong>Description</strong></th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Title</td>
+<td>Description</td>
+</tr>
+<tr class="even">
 <td>Staff Group</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Vacancies</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Vacancy Name</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Vacancy Opened Date</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Vacancy Closed Date</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Days Open</td>
 <td>Days between Vacancy Opened Date and Current Date</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Vacancy Description</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Vacancy Position</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Vacancy Position Description</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>View Selectors</p>
+</tbody></table>
+<p class="pdf-section-label">View Selectors</p>
 <p>Bar Graph (default); Table</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Vacancy Start Date</p>
 <p>RAG Status (Days Open Column)</p>
 <p>Return only Open / Closed Vacancies</p>
-<p>Example Screenshot</p>
-<p><img src="../31/media/image5.png" style="width:6.27361in;height:3.22708in" /></p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_005.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:601px;height:auto;" /></p>
 <h2 id="employment-checks-tab">Employment Checks Tab</h2>
-<p>This analysis shows the Mandatory Employment Checklist Status for
-Employees and Applicants as at an effective date. The criteria used for
-each check can be seen below:</p>
-<p><strong>Checklist Criteria</strong></p>
+<p>This analysis shows the Mandatory Employment Checklist Status for Employees and Applicants as at an effective date. The criteria used for each check can be seen below:</p>
+<p>Checklist Criteria</p>
 <table>
-<thead>
-<tr class="header">
-<th><strong>Check</strong></th>
-<th><strong>Data Item</strong></th>
-<th><strong>Check Detail</strong></th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Check</td>
+<td>Data Item</td>
+<td>Check Detail</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>&quot;EIT Verification of ID on Recr&quot;.&quot;ID Checked</td>
+<td>If either ID Checked Date has been completed then the report</td>
+</tr>
+<tr class="odd">
 <td>ID Check</td>
-<td>"EIT Verification of ID on Recr"."ID Checked Date"; "EIT Verification of ID on Hire"."ID Checked Date"</td>
-<td>If either ID Checked Date has been completed then the report will return 'Checked' otherwise it will return 'Not Checked'.</td>
+<td>Date&quot;; &quot;EIT Verification of ID on Hire&quot;.&quot;ID Checked Date&quot;</td>
+<td>will return &#x27;Checked&#x27; otherwise it will return &#x27;Not Checked&#x27;.</td>
 </tr>
 <tr class="even">
 <td>Right to Work</td>
-<td>"Human Resources - Person EIT Details"."EIT Illegal Working Checklist - List A"."Source Document Checked"; "Human Resources - Person EIT Details"."EIT Illegal Working Checklist - List B Group 1"."Source Document Checked"; "Human Resources - Person EIT Details"."EIT Illegal Working Checklist - List B Group 2"."Source Document Checked"; "Human Resources - Person EIT Details"."EIT Illegal Working Checklist - List B (First Combination)"."Reference Number"</td>
-<td><p>An Employee fulfils the Right to Work criteria if:</p>
-<p>Work Permit Required = ‘Yes’ AND List B (First Combination) Reference Number IS NOT NULL and Is in Date</p>
-<p>OR Residency Status = ‘Temporary’ AND List B Group 1 Source Document Checked IS NOT NULL and Is in Date</p>
-<p>OR Residency Status = ‘Temporary’ AND LIST B Group 2 Source Document Checked IS NOT NULL and Is in Date</p>
-<p>OR List A Source Document Checked IS NOT NULL.</p>
-<p>'Checked' is returned for employees fulfilling the criteria otherwise 'Not Checked' is returned.</p></td>
+<td>&quot;Human Resources - Person EIT Details&quot;.&quot;EIT Illegal Working Checklist - List A&quot;.&quot;Source Document Checked&quot;; &quot;Human Resources - Person EIT Details&quot;.&quot;EIT Illegal Working Checklist - List B Group 1&quot;.&quot;Source Document Checked&quot;; &quot;Human Resources - Person EIT Details&quot;.&quot;EIT Illegal Working Checklist - List B Group 2&quot;.&quot;Source Document Checked&quot;; &quot;Human Resources - Person EIT Details&quot;.&quot;EIT Illegal Working Checklist - List B (First Combination)&quot;.&quot;Reference Number&quot;; &quot;Human Resources - Person EIT Details&quot;.&quot;EIT Illegal Working Checklist - Online Services&quot;.&quot;Source Checked&quot;</td>
+<td>An Employee fulfils the Right to Work criteria if: Work Permit Required = ‘Yes’ AND List B (First Combination) Reference Number IS NOT NULL and Is in Date OR Residency Status = ‘Temporary’ AND List B Group 1 Source Document Checked IS NOT NULL and Is in Date OR Residency Status = ‘Temporary’ AND LIST B Group 2 Source Document Checked IS NOT NULL and Is in Date OR List A Source Document Checked IS NOT NULL OR Online Services Source Checked IS NOT NULL. &#x27;Checked&#x27; is returned for employees fulfilling the criteria otherwise &#x27;Not Checked&#x27; is returned.</td>
 </tr>
 <tr class="odd">
-<td>Professional Registration/Qualifications</td>
-<td>"Human Resources - Position EIT Details"."EIT NHS Reg and Membership Post Reqts"."Register and Membership Body"; "Human Resources - Position EIT Details"."EIT NHS Reg and Membership Post Reqts"."Registration Requirements"; "EIT Employment Checklist Detail"."Date of Qualifications Check"</td>
-<td>Where the Registration and Membership Requirements against the Position are not set and the Date of Qualifications Check IS NOT populated then 'Prof Reg Requirements Not Set, Qualifications Not Checked' is returned. Where the Registration and Membership Requirements against the Position are not set and the Date of Qualifications Check IS populated then 'Prof Reg Requirements Not Set, Qualifications Checked' is returned. Where Registration and Membership Requirements are set then either 'Match' or 'NoMatch' is returned depending on whether the requirements have been met.</td>
+<td></td>
+<td>&quot;Human Resources - Position EIT Details&quot;.&quot;EIT NHS Reg and Membership Post Reqts&quot;.&quot;Register and Membership Body&quot;;</td>
+<td>Where the Registration and Membership Requirements against the Position are not set and the Date of Qualifications Check IS NOT populated then &#x27;Prof Reg Requirements Not Set, Qualifications Not Checked&#x27; is returned. Where the Registration and Membership Requirements</td>
 </tr>
 <tr class="even">
-<td>Ref and History Checks</td>
-<td>"EIT Employment Checklist"."Employment History"; "EIT Employment Checklist"."References"</td>
-<td>Where either the Employment History or the References field is NULL then 'Not Checked' is returned otherwise 'Checked' is returned.</td>
+<td>Professional</td>
+<td>&quot;Human Resources - Position EIT</td>
+<td>against the Position are not set</td>
 </tr>
 <tr class="odd">
+<td>Registration/Qualifications</td>
+<td>Details&quot;.&quot;EIT NHS Reg and Membership Post Reqts&quot;.&quot;Registration Requirements&quot;; &quot;EIT Employment Checklist Detail&quot;.&quot;Date of Qualifications Check&quot;</td>
+<td>and the Date of Qualifications Check IS populated then &#x27;Prof Reg Requirements Not Set, Qualifications Checked&#x27; is returned. Where Registration and Membership Requirements are set then either &#x27;Match&#x27; or &#x27;NoMatch&#x27; is returned depending on whether the requirements have been met.</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>&quot;EIT Employment Checklist&quot;.&quot;Employment</td>
+<td>Where either the Employment History or the References field is</td>
+</tr>
+<tr class="odd">
+<td>Ref and History Checks</td>
+<td>History&quot;; &quot;EIT Employment Checklist&quot;.&quot;References&quot;</td>
+<td>NULL then &#x27;Not Checked&#x27; is returned otherwise &#x27;Checked&#x27; is returned.</td>
+</tr>
+<tr class="even">
 <td>DBS Details</td>
-<td>"Position"."DBS Disclosure Type"; "Human Resources - Position EIT Details"."EIT NHS Registration and Membership Post Reqts"."DBS Requirements"</td>
-<td>Where DBS Requirements are not set against the position but are recorded against the individual, 'DBS Details Recorded But No Requirements Set' is returned and the cell is highlighted amber. Where DBS Requirements are not set against the position and are not recorded against the individual then 'DBS Requirements set to None' is returned. Where DBS Requirements are set against the position and recorded against the individual then either 'Lower', 'Match' or 'Higher' is returned depending on how the requirements are set.</td>
+<td>&quot;Position&quot;.&quot;DBS Disclosure Type&quot;; &quot;Human Resources - Position EIT Details&quot;.&quot;EIT NHS Registration and Membership Post Reqts&quot;.&quot;DBS Requirements&quot;</td>
+<td>Where DBS Requirements are not set against the position but are recorded against the individual, &#x27;DBS Details Recorded But No Requirements Set&#x27; is returned and the cell is highlighted amber. Where DBS Requirements are not set against the position and are not recorded against the individual then &#x27;DBS Requirements set to None&#x27; is returned. Where DBS Requirements are set against the position and recorded against the individual then either &#x27;Lower&#x27;, &#x27;Match&#x27; or &#x27;Higher&#x27; is returned depending on how the requirements are set.</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td>Where the Date of Medical Clearance is NULL then &#x27;Not</td>
 </tr>
 <tr class="even">
 <td>Medical Checks</td>
-<td>"EIT Employment Checklist Detail"."Date of Medical Clearance"</td>
-<td>Where the Date of Medical Clearance is NULL then 'Not Checked' is returned otherwise 'Checked' is returned.</td>
+<td>&quot;EIT Employment Checklist Detail&quot;.&quot;Date of Medical Clearance&quot;</td>
+<td>Checked&#x27; is returned otherwise &#x27;Checked&#x27; is returned.</td>
 </tr>
-</tbody>
-</table>
-
-<p>Data Items</p>
+</tbody></table>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th><strong>Title</strong></th>
-<th><strong>Description</strong></th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Title</td>
+<td>Description</td>
+</tr>
+<tr class="even">
 <td>Employee / Applicant Number</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Title</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Last Name</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>First Name</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Org Level 1-13</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Staff Group</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Latest Start Date (Employees Only)</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Position</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>ID Check</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Right to Work Check</td>
 <td></td>
 </tr>
+<tr class="even">
+<td>Professional Registration /</td>
+<td></td>
+</tr>
 <tr class="odd">
-<td>Professional Registration / Qualifications Checks</td>
+<td>Qualifications Checks</td>
 <td></td>
 </tr>
 <tr class="even">
@@ -731,29 +731,29 @@ each check can be seen below:</p>
 <td></td>
 </tr>
 <tr class="odd">
-<td>Date Confirmed Personal Information</td>
+<td>Date Confirmed Personal</td>
 <td></td>
 </tr>
 <tr class="even">
+<td>Information</td>
+<td></td>
+</tr>
+<tr class="odd">
 <td>Date Confirmed E&amp;D Information</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Prompts</p>
+</tbody></table>
+<p class="pdf-section-label">Prompts</p>
 <p>Effective Date</p>
 <p>Employee Latest Start Date &gt;= (Employees)</p>
 <p>Projected Hire Date &gt;= (Applicants)</p>
 <p>Status (Applicants)</p>
-<p>Example Screenshot</p>
-<p><img src="../31/media/image6.png" style="width:6.26806in;height:1.76791in" /></p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_006.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h2 id="activity-summary-tab">Activity Summary Tab</h2>
-<p>Description</p>
-<p>This dashboard tab contains several KPIs and analyses designed to enable
-users to analyse the amount of time it takes for applicants to progress
-through the recruitment process.</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Description</p>
+<p>This dashboard tab contains several KPIs and analyses designed to enable users to analyse the amount of time it takes for applicants to progress through the recruitment process.</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Vacancy</p>
 <p>Recruiter</p>
 <p>Staff Group</p>
@@ -762,50 +762,41 @@ through the recruitment process.</p>
 <p>Organisation</p>
 <p>Activity Date Between</p>
 <p>Calculation Method (Default = Working Days)</p>
-<p>Restrict to Hires Within X Months: <strong><em>this allows users to restrict
-analyses within the page to only return data based on Hires within a
-user specified period.</em></strong></p>
-<p>Calculations</p>
+<p>Restrict to Hires Within X Months: this allows users to restrict analyses within the page to only return data based on Hires within a user specified period.</p>
+<p class="pdf-section-label">Calculations</p>
 <p>Working Days = Number of Calendar Days divide by 7 and multiply by 5</p>
 <h3 id="key-performance-indicators-kpis">Key Performance Indicators (KPIs)</h3>
-<p>Summary Description</p>
-<p>A range of KPIs are provided with a description of each one available
-within the KPI itself or via the Dashboard Help link at the top of the
-dashboard. The RAG status thresholds set against each KPI can be changed
-by users using the prompts provided.</p>
-<p>Detailed Description</p>
+<p class="pdf-section-label">Summary Description</p>
+<p>A range of KPIs are provided with a description of each one available within the KPI itself or via the Dashboard Help link at the top of the dashboard. The RAG status thresholds set against each KPI can be changed by users using the prompts provided.</p>
+<p class="pdf-section-label">Detailed Description</p>
 <table>
-<thead>
-<tr class="header">
-<th><strong>KPI</strong></th>
-<th><strong>Description</strong></th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>KPI</td>
+<td>Description</td>
+</tr>
+<tr class="even">
 <td>Conditional Offer to Unconditional Offer</td>
 <td>The average number of days between an applicant being set to a status of Offered Post Conditional and a status of Offered Post Unconditional. If applicants have not been set to either of these two status, they will not be included in the calculation.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Interview to Conditional Offer</td>
 <td>The average number of days between an applicant being set to a status of First Interview and a status of Offered Post Conditional. If applicants have not been set to either of these two status, they will not be included in the calculation.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Shortlisting to Interview</td>
 <td>The average number of days between an applicant being set to a status of Shortlisted 1st Interview and a status of First Interview. If applicants have not been set to either of these two status, they will not be included in the calculation.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Vacancy Opened to Unconditional Offer</td>
 <td>The average number of days between the Vacancy Opened Date (this is the Requisition From Date on the Requisition and Vacancy Form) and an applicant being set to a status of Offered Post Unconditional. If applicants have not been set to either of these two status, they will not be included in the calculation.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Unconditional Offer to Hire Date</td>
 <td>The average number of days between Unconditional Offer and Hire Date. If applicants have not been set to either of these two status, they will not be included in the calculation. Please note that this KPI does not use a RAG status prompt.</td>
 </tr>
-</tbody>
-</table>
-
-<p>Prompts:</p>
+</tbody></table>
+<p class="pdf-section-label">Prompts:</p>
 <p>Gauge 1 Amber From</p>
 <p>Red From</p>
 <p>Gauge 2 Amber From</p>
@@ -814,103 +805,80 @@ by users using the prompts provided.</p>
 <p>Red From</p>
 <p>Gauge 4 Amber From</p>
 <p>Red From</p>
-<p>Calculations</p>
-<p>Average Days = Average number of days between previous status and
-current status.</p>
-<p>Example Screenshot</p>
-<p><img src="../31/media/image7.png" style="width:6.06736in;height:5.83403in" /></p>
+<p class="pdf-section-label">Calculations</p>
+<p>Average Days = Average number of days between previous status and current status.</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_007.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:581px;height:auto;" /></p>
 <h3 id="dbs-activity">DBS Activity</h3>
-<p>Description</p>
-<p>This analysis is designed to show the average days difference and actual
-days difference between the date DBS/CoGS was requested and the date
-received, grouped by Org L1-13. Clicking on an Organisation Name within
-the summary table allows users to view assignments within that
-organisation in the table below.</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show the average days difference and actual days difference between the date DBS/CoGS was requested and the date received, grouped by Org L1-13. Clicking on an Organisation Name within the summary table allows users to view assignments within that organisation in the table below.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th>Title</th>
-<th>Description</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Title</td>
+<td>Description</td>
+</tr>
+<tr class="even">
 <td>Applicant Number</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Applicant Name</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Date DBS/COGS Requested</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Date DBS/COGS Received</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Days Difference</td>
 <td>Number of days difference between the date DBS/CoGS was requested and the date received</td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../31/media/image8.png" style="width:4.83333in;height:3.23491in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_008.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:463px;height:auto;" /></p>
 <h3 id="reference-activity">Reference Activity</h3>
-<p>Description</p>
-<p>This analysis is designed to show the average days difference and actual
-days difference between the date a Reference was requested and the date
-received, grouped by Org L1-13. Clicking on an Organisation Name within
-the summary table allows users to view assignments within that
-organisation in the table below.</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show the average days difference and actual days difference between the date a Reference was requested and the date received, grouped by Org L1-13. Clicking on an Organisation Name within the summary table allows users to view assignments within that organisation in the table below.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th>Title</th>
-<th>Description</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Title</td>
+<td>Description</td>
+</tr>
+<tr class="even">
 <td>Applicant Number</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Applicant Name</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Date Requested</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Date Received</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Days Difference</td>
 <td>Number of days difference between the date a Reference was requested and the date received</td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../31/media/image9.png" style="width:4.175in;height:3.54875in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_009.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:400px;height:auto;" /></p>
 <h2 id="activity-tab">Activity Tab</h2>
-<p>Description</p>
-<p>This dashboard tab is designed to enable users to analyse the amount of
-time it takes for applicants to progress through the recruitment
-process. The analysis shows the number of days each applicant has taken
-to change status (for example a ‘10’ in the ‘Offer Accepted’ column
-would mean it took 10 days for the applicant to reach that status from
-<strong>their previous status</strong>). The summary analysis shows the average
-number of days, whereas the detail shows the exact number by applicant.</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Description</p>
+<p>This dashboard tab is designed to enable users to analyse the amount of time it takes for applicants to progress through the recruitment process. The analysis shows the number of days each applicant has taken to change status (for example a ‘10’ in the ‘Offer Accepted’ column would mean it took 10 days for the applicant to reach that status from their previous status). The summary analysis shows the average number of days, whereas the detail shows the exact number by applicant.</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Vacancy</p>
 <p>Recruiter</p>
 <p>Staff Group</p>
@@ -919,48 +887,23 @@ number of days, whereas the detail shows the exact number by applicant.</p>
 <p>Organisation</p>
 <p>Activity Date Between</p>
 <p>Calculation Method (Default = Working Days)</p>
-<p>Restrict to Hires Within X Months: <strong><em>this allows users to restrict
-analyses within the page to only return data based on Hires within a
-user specified period.</em></strong></p>
-<p>Column Selectors</p>
+<p>Restrict to Hires Within X Months: this allows users to restrict analyses within the page to only return data based on Hires within a user specified period.</p>
+<p class="pdf-section-label">Column Selectors</p>
 <p>Job Role / Organisation Level 1- 13 / Recruiter</p>
-<p>Columns</p>
-<table>
-<thead>
-<tr class="header">
-<th>Requisition Name</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Requisition Start Date</td>
-</tr>
-<tr class="even">
-<td>Applicant</td>
-</tr>
-<tr class="odd">
-<td>Applicant Name</td>
-</tr>
-<tr class="even">
-<td>Applicant Status</td>
-</tr>
-</tbody>
-</table>
-
-<p>Calculations</p>
-<p>Days to Status = Number of days between previous status and current
-status. Where status = ‘Application Pack Requested’ then date between
-vacancy start date and applicant status start date.</p>
-<p>Example Screenshot</p>
-<p><img src="../31/media/image10.png" style="width:6.0875in;height:3.83333in" /></p>
+<p class="pdf-section-label">Columns</p>
+<p>Requisition Name</p>
+<p>Requisition Start Date</p>
+<p>Applicant</p>
+<p>Applicant Name</p>
+<p>Applicant Status</p>
+<p class="pdf-section-label">Calculations</p>
+<p>Days to Status = Number of days between previous status and current status. Where status = ‘Application Pack Requested’ then date between vacancy start date and applicant status start date.</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_010.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:583px;height:auto;" /></p>
 <h2 id="applicant-requirements">Applicant Requirements</h2>
-<p>Description</p>
-<p>A number of applicant requirements summary analyses available in Gauge,
-Graph and Table views based on the employee versions available within
-the NHS Staff Requirements Dashboard. The analyses are designed to
-provide intelligence on what employment checks need to be completed at
-applicant stage prior to hire.</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Description</p>
+<p>A number of applicant requirements summary analyses available in Gauge, Graph and Table views based on the employee versions available within the NHS Staff Requirements Dashboard. The analyses are designed to provide intelligence on what employment checks need to be completed at applicant stage prior to hire.</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Organisation Name</p>
 <p>Role</p>
 <p>Staff Group</p>
@@ -970,422 +913,365 @@ applicant stage prior to hire.</p>
 <p>Pay Scale</p>
 <p>Vacancy Name</p>
 <p>Effective Date</p>
-<p>Gauge Prompts</p>
+<p class="pdf-section-label">Gauge Prompts</p>
 <table>
 <tbody>
 <tr class="odd">
-<td><p>Prof Reg Gauge Low Value</p>
-<p>DBS Gauge Low Value</p>
-<p>Right to Work Gauge Low Value</p></td>
-<td><p>Prof Reg Gauge High Value</p>
-<p>DBS Gauge High Value</p>
-<p>Right to Work Gauge High Value</p></td>
+<td>Prof Reg Gauge Low Value</td>
+<td>Prof Reg Gauge High Value</td>
 </tr>
-</tbody>
-</table>
-
-<p>Gauges</p>
+<tr class="even">
+<td>DBS Gauge Low Value</td>
+<td>DBS Gauge High Value</td>
+</tr>
+<tr class="odd">
+<td>Right to Work Gauge Low Value</td>
+<td>Right to Work Gauge High Value</td>
+</tr>
+</tbody></table>
+<p class="pdf-section-label">Gauges</p>
 <table>
-<thead>
-<tr class="header">
-<th><strong>Title</strong></th>
-<th><strong>Description</strong></th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Title</td>
+<td>Description</td>
+</tr>
+<tr class="even">
 <td>DBS Check %</td>
 <td>(Number of applicants that require a DBS with a DBS check at the correct level recorded / Number of applicants with a DBS requirement) * 100</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Right to Work %</td>
 <td>(Number of applicant records with a Right to Work check recorded / Total Number of Applicants) * 100</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Prof Reg %</td>
 <td>(Number of applicants that require a prof reg with a current (as at report run date) prof reg recorded / Number of applicants with a prof reg requirement) * 100</td>
 </tr>
-</tbody>
-</table>
-
-<p><em>Right to Work Criteria:</em></p>
-<p><em>An Applicant fulfils the Right to Work criteria if:<br />
-Right to Work Required = ‘Yes’ AND List B (First Combination) Reference
-Number IS NOT NULL and Is in Date<br />
-OR Residency Status = ‘Temporary’ AND List B Group 1 Source Document
-Checked IS NOT NULL and Is in Date<br />
-OR Residency Status = ‘Temporary’ AND LIST B Group 2 Source Document
-Checked IS NOT NULL and Is in Date<br />
-OR List A Source Document Checked IS NOT NULL.</em></p>
-<p>Formatting</p>
+</tbody></table>
+<p>Right to Work Criteria:</p>
+<p>An Applicant fulfils the Right to Work criteria if:</p>
+<p>Right to Work Required = ‘Yes’ AND List B (First Combination) Reference Number IS NOT NULL and Is in Date</p>
+<p>OR Residency Status = ‘Temporary’ AND List B Group 1 Source Document Checked IS NOT NULL and Is in Date</p>
+<p>OR Residency Status = ‘Temporary’ AND LIST B Group 2 Source Document Checked IS NOT NULL and Is in Date</p>
+<p>OR List A Source Document Checked IS NOT NULL.</p>
+<p class="pdf-section-label">Formatting</p>
 <p>Red: 0-60</p>
 <p>Yellow 61-80</p>
 <p>Green: 81-100</p>
-<p>Parameters are provided to enable users to vary the above values for
-each gauge.</p>
-<p>Example Screenshots</p>
-<p><img src="../31/media/image11.png" style="width:6.26806in;height:1.36812in" /></p>
+<p>Parameters are provided to enable users to vary the above values for each gauge.</p>
+<p class="pdf-section-label">Example Screenshots</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_011.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h3 id="professional-registrations-by-staff-group">Professional Registrations by Staff Group</h3>
-<p>Description</p>
-<p>This analysis is designed to show the correct in-date professional
-registrations where they are required, grouped by various grouping items
-that includes Registration or Membership Body, Occupation Code, Pay
-Grade, Staff Group and Job Role.</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show the correct in-date professional registrations where they are required, grouped by various grouping items that includes Registration or Membership Body, Occupation Code, Pay Grade, Staff Group and Job Role.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th>Title</th>
-<th>Description</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Title</td>
+<td>Description</td>
+</tr>
+<tr class="even">
 <td>Staff Group</td>
 <td>Staff group associated with Job Role in position</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Applicant Count</td>
 <td>Total Number of Applicants</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Prof Reg Checks</td>
 <td>Number of applicants that require a Prof Reg who have obtained it</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Prof Reg %</td>
 <td>Number of applicants that require a Prof Reg who have obtained it / Number of applicants that require Prof Reg * 100</td>
 </tr>
-</tbody>
-</table>
-
-<p>Filters</p>
+</tbody></table>
+<p class="pdf-section-label">Filters</p>
 <p>Include only records where a registration is required.</p>
-<p>Example Screenshot</p>
-<p><img src="../31/media/image12.png" style="width:4.5in;height:2.71467in" /></p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_012.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:431px;height:auto;" /></p>
 <h3 id="dbs-checks-by-staff-group">DBS Checks by Staff Group</h3>
-<p>Description</p>
-<p>This analysis is designed to show which groups of applicants have had an
-appropriate DBS check where one is required.</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show which groups of applicants have had an appropriate DBS check where one is required.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th>Title</th>
-<th>Description</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Title</td>
+<td>Description</td>
+</tr>
+<tr class="even">
 <td>Staff Group</td>
 <td>Staff group associated with Job Role in position</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Applicant Count</td>
 <td>Total Number of Applicants</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>DBS Checks</td>
 <td>Number of Applicants Requiring a DBS Check</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>DBS %</td>
 <td>Number of applicants that require DBS check who have the correct DBS check level recorded (or higher) / Number of applicants that require DBS * 100</td>
 </tr>
-</tbody>
-</table>
-
-<p>Filters</p>
+</tbody></table>
+<p class="pdf-section-label">Filters</p>
 <p>Include only records where DBS is required.</p>
-<p>Example Screenshot</p>
-<p><img src="../31/media/image13.png" style="width:4.43333in;height:2.66721in" /></p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_013.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:424px;height:auto;" /></p>
 <h3 id="right-to-work-by-staff-group">Right to Work by Staff Group</h3>
-<p>Description</p>
-<p>This analysis is designed to show which groups of applicants have got an
-in-date right to work where one is required.</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show which groups of applicants have got an in-date right to work where one is required.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th>Title</th>
-<th>Description</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Title</td>
+<td>Description</td>
+</tr>
+<tr class="even">
 <td>Staff Group</td>
 <td>Staff group associated with Job Role in position</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Applicant Count</td>
 <td>Total Number of Applicants</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Valid RTW</td>
 <td>Number of Applicants with RTW check completed</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>RTW %</td>
 <td>RTW Checks Completed / Total Number of Applicants * 100</td>
 </tr>
-</tbody>
-</table>
-
-<p>Filters</p>
+</tbody></table>
+<p class="pdf-section-label">Filters</p>
 <p>None</p>
-<p>Example Screenshot</p>
-<p><img src="../31/media/image14.png" style="width:4.41667in;height:2.67166in" /></p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_014.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:423px;height:auto;" /></p>
 <h2 id="prof-reg-matching">Prof Reg Matching</h2>
-<p>Description</p>
-<p>This tab is designed to provide the user with a list of applicants that
-require a professional registration and whether they have obtained that
-registration.</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Description</p>
+<p>This tab is designed to provide the user with a list of applicants that require a professional registration and whether they have obtained that registration.</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Matching Result (Default ‘No Match’)</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th>Applicant Number</th>
-<th>Staff Group</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Applicant Number</td>
+<td>Staff Group</td>
+</tr>
+<tr class="even">
 <td>Applicant Name</td>
 <td>Organisation Name</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Position Name</td>
 <td>Registration Body</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Matching</td>
 <td>Professional Registration Number</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Expiry Date</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../31/media/image15.png" style="width:6.26806in;height:1.5121in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_015.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h2 id="dbs-checks">DBS Checks</h2>
-<p>Description</p>
-<p>This tab is designed to provide the user with a list of applicants that
-require a DBS check and the level at which they have been checked.</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Description</p>
+<p>This tab is designed to provide the user with a list of applicants that require a DBS check and the level at which they have been checked.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th>Applicant Number</th>
-<th>Type of DBS Req.</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Applicant Number</td>
+<td>Type of DBS Req.</td>
+</tr>
+<tr class="even">
 <td>Last Name</td>
 <td>Type of DBS Disclosure</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>First Name</td>
 <td>Date DBS/CoGS Received</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Title</td>
 <td>DBS Disclosure Issue Date</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Email Address</td>
 <td>DBS Website Check Date</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Position Name</td>
 <td>DBS Website Match</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>DBS Match</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../31/media/image16.png" style="width:6.26806in;height:1.74247in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_016.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h2 id="right-to-work">Right to Work</h2>
-<p>Description</p>
-<p>This tab is designed to provide the user with a list of applicants that
-do or do not have Right to Work Checks recorded in ESR.</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Description</p>
+<p>This tab is designed to provide the user with a list of applicants that do or do not have Right to Work Checks recorded in ESR.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th>Applicant Number</th>
-<th>Source Document</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Applicant Number</td>
+<td>Source Document</td>
+</tr>
+<tr class="even">
 <td>Title</td>
 <td>Source Document Checked</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Last Name</td>
 <td>Reference Number</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>First Name</td>
 <td>Valid From</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Organisation</td>
 <td>Valid To</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Staff Group</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../31/media/image17.png" style="width:6.26806in;height:2.02306in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_017.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h2 id="job-bulletin">Job Bulletin</h2>
-<p>Description</p>
-<p>The Recruitment Job Bulletin analysis enables users to analyse all
-vacancies that are open in the selected period.</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Description</p>
+<p>The Recruitment Job Bulletin analysis enables users to analyse all vacancies that are open in the selected period.</p>
+<p class="pdf-section-label">Prompts</p>
 <p>*Date Between</p>
 <p>*Vacancy</p>
 <p>Staff Group</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th>Staff Group</th>
-<th>Vacancy Pay Grade</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Staff Group</td>
+<td>Vacancy Pay Grade</td>
+</tr>
+<tr class="even">
 <td>Requisition</td>
 <td>Budgeted FTE</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Requisition Description</td>
 <td>Frequency</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Vacancy Name</td>
 <td>Activity Closing Date</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Vacancy Description</td>
 <td>External Contact Name</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Job Role</td>
 <td>Vacancy Status</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Activity Name</td>
 <td>Vacancy Position Number</td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../31/media/image18.png" style="width:6.26806in;height:1.7793in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_018.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h2 id="applicants-against-vacancy">Applicants against Vacancy</h2>
-<p>Description</p>
-<p>This analysis is designed to show applicants against vacancies that were
-open during the period selected.</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show applicants against vacancies that were open during the period selected.</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Vacancy Status</p>
 <p>Applicant Name</p>
 <p>Appilcant Status</p>
 <p>Date Between</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th>Vacancy Name</th>
-<th>Applicant Number</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Vacancy Name</td>
+<td>Applicant Number</td>
+</tr>
+<tr class="even">
 <td>Vacancy Description</td>
 <td>Applicant Name</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Organisation</td>
 <td>Rejection Reason</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Recruiter Name</td>
 <td>Disabled</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Closing Date</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../31/media/image19.png" style="width:6.26806in;height:1.80742in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_019.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h2 id="interview-schedule">Interview Schedule</h2>
-<p>Description</p>
-<p>This analysis enables users to identify those applicants scheduled to
-attend an interview, their interview times and interviewees on specified
-dates for specified vacancies and staff group.</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis enables users to identify those applicants scheduled to attend an interview, their interview times and interviewees on specified dates for specified vacancies and staff group.</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Date Between</p>
 <p>Vacancy Name</p>
 <p>Vacancy Staff Group</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th>Recruiter Name</th>
-<th>Interview Location</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Recruiter Name</td>
+<td>Interview Location</td>
+</tr>
+<tr class="even">
 <td>Interview Date</td>
 <td>Vacancy Role</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Interview Type</td>
 <td>Vacancy Staff Group</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Interview Time</td>
 <td>Vacancy Name</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Interviewers</td>
 <td>Applicant Name</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Where to Report To</td>
 <td>Applicant Number</td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../31/media/image20.png" style="width:6.26806in;height:1.62996in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_020.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h2 id="applicant-and-vacancy-listing">Applicant and Vacancy Listing</h2>
-<p>Description</p>
-<p>This tab contains two analyses designed to show applications and
-vacancies that are open as at the effective date. These may be used to
-tidy up applications and vacancies going unused in ESR.</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Description</p>
+<p>This tab contains two analyses designed to show applications and vacancies that are open as at the effective date. These may be used to tidy up applications and vacancies going unused in ESR.</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Vacancy Opened Date Between</p>
 <p>Applicant Number</p>
 <p>Vacancy Name</p>
@@ -1394,28 +1280,29 @@ tidy up applications and vacancies going unused in ESR.</p>
 <p>Vacancy Status</p>
 <p>Effective Date</p>
 <h3 id="open-applications">Open Applications</h3>
-<p>Description</p>
-<p>This analysis is designed to show vacancies still open as at an
-effective date (default: Today) along with applicants.</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show vacancies still open as at an effective date (default: Today) along with applicants.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<thead>
-<tr class="header">
-<th>Vacancy Name</th>
-<th>Status End Date</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Vacancy Name</td>
+<td>Status Start Date</td>
+</tr>
+<tr class="even">
 <td>Activity End Date</td>
+<td>Status End Date</td>
+</tr>
+<tr class="odd">
+<td>Organisation</td>
 <td>Termination Reason</td>
 </tr>
 <tr class="even">
-<td>Organisation</td>
+<td>Vacancy Role</td>
 <td>Date Application Received</td>
 </tr>
 <tr class="odd">
-<td>Vacancy Role</td>
+<td>Vacancy Staff Group</td>
 <td>Vacancy Opened Date</td>
 </tr>
 <tr class="even">
@@ -1423,78 +1310,384 @@ effective date (default: Today) along with applicants.</p>
 <td>Vacancy Closed Date</td>
 </tr>
 <tr class="odd">
-<td>Applicant Number</td>
+<td>Requisition Name</td>
 <td>Application Last Updated Date</td>
 </tr>
 <tr class="even">
-<td>Applicant Name</td>
+<td>Applicant Number</td>
 <td>Projected Hire Date</td>
 </tr>
 <tr class="odd">
-<td>Applicant Status</td>
+<td>Applicant Name</td>
 <td>Vacancy Status</td>
 </tr>
 <tr class="even">
-<td>Status Start Date</td>
+<td>Applicant Status</td>
 <td>Person Type</td>
 </tr>
 <tr class="odd">
-<td>Vacancy Staff Group</td>
+<td>Applicant Position Number</td>
 <td>Vacancy Position Number</td>
 </tr>
 <tr class="even">
-<td>Requisition Name</td>
+<td>Applicant Position Name</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../31/media/image21.png" style="width:6.26806in;height:1.50808in" /></p>
-<h3 id="vacancies-without-applications">Vacancies without Applications</h3>
-<p>Description</p>
-<p>This analysis is designed to show vacancies that are ‘vacant’ (i.e. have
-no applications against them) as at an effective date (default: Today).</p>
-<p>Data Items</p>
-<table>
-<thead>
-<tr class="header">
-<th>Vacancy Name</th>
-<th>Recruiter Name</th>
+<tr class="odd">
+<td>Applicant Staff Group</td>
+<td></td>
 </tr>
-</thead>
+<tr class="even">
+<td>Applicant Organisation Name</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Applicant Job Role</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Applicant Occupation Code</td>
+<td></td>
+</tr>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_021.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
+<h3 id="vacancies-without-applications">Vacancies without Applications</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show vacancies that are ‘vacant’ (i.e. have no applications against them) as at an effective date (default: Today).</p>
+<p class="pdf-section-label">Data Items</p>
+<table>
 <tbody>
 <tr class="odd">
+<td>Vacancy Name</td>
+<td>Recruiter Name</td>
+</tr>
+<tr class="even">
 <td>Activity End Date</td>
 <td>Vacancy Opened Date</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Organisation</td>
 <td>Vacancy Closed Date</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Vacancy Role</td>
 <td>Vacancy Status</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Requisition Name</td>
 <td>Vacancy Description</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Requisition Description</td>
 <td>Vacancy Staff Group</td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../31/media/image22.png" style="width:6.26806in;height:1.7639in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_022.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
+<h2 id="employee-data-quality">Employee Data Quality</h2>
+<h3 id="csd-omp-or-osp-is-null">CSD, OMP or OSP is Null</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis enables users to identify where an employee has missing OSP, OMP or CSD entries.</p>
+<p class="pdf-section-label">Data Items</p>
+<table>
+<tbody>
+<tr class="odd">
+<td>Organisation Name</td>
+<td>CSD 3 Months</td>
+</tr>
+<tr class="even">
+<td>Employee Number</td>
+<td>CSD 12 Months</td>
+</tr>
+<tr class="odd">
+<td>Employee Name</td>
+<td>NHS OSP Scheme</td>
+</tr>
+<tr class="even">
+<td>CSD 1 Week</td>
+<td>NHS OMP Scheme</td>
+</tr>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_023.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
+<h2 id="applicant-data-quality">Applicant Data Quality</h2>
+<p class="pdf-section-label">Description</p>
+<p>This tab is designed to provide the user with a list of applicants who falls under one or more of the Applicant tests described below.</p>
+<p class="pdf-section-label">Prompts</p>
+<p>Organisation</p>
+<p>Person Type</p>
+<p>Applicant Person Type</p>
+<p>Exclude Applicant Number(s)</p>
+<p>Effective Date (Default: Current Date)</p>
+<p>Applicants without an update in X Months (specify number of months a record has not had an update – default: -12)</p>
+<p class="pdf-section-label">Analyses</p>
+<p>A table is provided for each applicant related test described below. (Applicant Details have been removed for screen shots used within this guide).</p>
+<h3 id="applicants-with-multiple-applicant-numbers">Applicants with multiple applicant numbers</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show details of those applicants with more than one applicant record.</p>
+<p class="pdf-section-label">Filters</p>
+<p>Applicant Number BY NI Number greater than 1</p>
+<p>Include only records where NI Number is NOT Null</p>
+<p class="pdf-section-label">Data Items</p>
+<p>NI Number</p>
+<p>Applicant Numbers (Count Distinct)</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_024.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:311px;height:auto;" /></p>
+<h3 id="applicant-is-indicated-to-be-80-years-old-or-greater">Applicant is indicated to be 80 years old or greater</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show details of those applicants where the applicant’s date of birth indicates they are greater than 80 years old.</p>
+<p class="pdf-section-label">Filters</p>
+<p>The difference between Todays Date and the Applicant Date of Birth is greater than 29200 days</p>
+<p class="pdf-section-label">Data Items</p>
+<p>Applicant Number</p>
+<p>Date of Birth</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_025.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:370px;height:auto;" /></p>
+<h3 id="applicants-without-an-update-to-their-record-in-the-last-12-months">Applicants without an update to their record in the last 12 months</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show details of those applicant records that have not been updated for 12 months.</p>
+<p class="pdf-section-label">Filters</p>
+<p>Applicant Last Updated Date is less than or equal to 12 months from Current Date</p>
+<p class="pdf-section-label">Data Items</p>
+<p>Applicant Number</p>
+<p>Last Updated Date</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_026.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:498px;height:auto;" /></p>
+<h3 id="national-insurance-number-should-not-be-made-up-of-the-applicant-s-date-of-birth">National Insurance Number should not be made up of the Applicant&#x27;s Date of Birth</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show details of those applicants where the numbers within their National Insurance Number are their Date of Birth.</p>
+<p class="pdf-section-label">Filters</p>
+<p>Numbers within NI Number (XXXXXX) = Date of Birth (DD/MMM/YY)</p>
+<p class="pdf-section-label">Data Items</p>
+<p>Applicant Number</p>
+<p>NI Number</p>
+<p>Applicant Date of Birth</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_027.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:596px;height:auto;" /></p>
+<h3 id="national-insurance-number-should-not-contain-non-random-numeric-strings-or-have-a-null-value">National Insurance Number should not contain non-random, numeric strings, or have a Null Value</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show details of those applicants where the applicant’s National Insurance Number contains non-random string or is Null.</p>
+<p class="pdf-section-label">Filters</p>
+<p>National Insurance Number equals / is in: AA000000A; NX011111A; NX111111A; WL111111A; TM123456A; AB123456C</p>
+<p>OR National Insurance Number is LIKE: 111111; 222222; 333333; 444444; 555555; 666666; 777777; 888888; 999999; 000000; 123456</p>
+<p>OR National Insurance Number is Null</p>
+<p class="pdf-section-label">Data Items</p>
+<p>Applicant Number</p>
+<p>NI Number</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_028.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:499px;height:auto;" /></p>
+<h3 id="recruitment-source-should-not-be-null">Recruitment Source should not be Null</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show details of those applicants where recruitment source is not populated.</p>
+<p class="pdf-section-label">Filters</p>
+<p>Applicant Recruitment Source is NULL</p>
+<p class="pdf-section-label">Data Items</p>
+<p>Applicant Number</p>
+<p>Recruitment Source</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_029.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:262px;height:auto;" /></p>
+<h3 id="date-of-birth-should-not-be-null">Date of Birth should not be Null</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show details of those applicants where date of birth is not populated.</p>
+<p class="pdf-section-label">Filters</p>
+<p>Applicant Birth Date is Null</p>
+<p class="pdf-section-label">Data Items</p>
+<p>Applicant Number</p>
+<p>Date of Birth</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_030.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:216px;height:auto;" /></p>
+<h3 id="disability-should-not-be-null">Disability should not be Null</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show details of those applicants where the disability field is null.</p>
+<p class="pdf-section-label">Filters</p>
+<p>Applicant Disability is NULL</p>
+<p class="pdf-section-label">Data Items</p>
+<p>Applicant Number</p>
+<p>Disability</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_031.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:222px;height:auto;" /></p>
+<h3 id="ethnic-origin-should-not-be-null">Ethnic Origin should not be Null</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show details of those applicants where the ethnic origin field is null.</p>
+<p class="pdf-section-label">Filters</p>
+<p>Applicant Ethnic Origin is NULL</p>
+<p class="pdf-section-label">Data Items</p>
+<p>Applicant Number</p>
+<p>Ethnic Group</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_032.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:237px;height:auto;" /></p>
+<h3 id="nationality-should-not-be-null">Nationality should not be Null</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show details of those applicants whose nationality has not been completed (i.e. is null).</p>
+<p class="pdf-section-label">Filters</p>
+<p>Applicant Nationality is NULL</p>
+<p class="pdf-section-label">Data Items</p>
+<p>Applicant Number</p>
+<p>Nationality</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_033.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:216px;height:auto;" /></p>
+<h3 id="nhs-org-source-should-not-be-null-if-recruitment-source-is-the-nhs">NHS Org (Source) should not be Null if Recruitment Source is the NHS</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show details of those applicants where NHS Org (Source) is not populated and the recruitment source is an NHS organisation.</p>
+<p class="pdf-section-label">Filters</p>
+<p>Include only records where Applicant Recruitment Source is NHS Organisation</p>
+<p>AND Applicant NHS Org (Source) is Null</p>
+<p class="pdf-section-label">Data Items</p>
+<p>Applicant Number</p>
+<p>NHS Org Recruitment Source</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_034.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:495px;height:auto;" /></p>
+<h3 id="sexual-orientation-should-not-be-null">Sexual Orientation should not be Null</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show details of those of applicants where sexual orientation is not populated.</p>
+<p class="pdf-section-label">Filters</p>
+<p>Applicant Sexual Orientation is Null</p>
+<p class="pdf-section-label">Data Items</p>
+<p>Applicant Number</p>
+<p>Sexual Orientation</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_035.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:270px;height:auto;" /></p>
+<h3 id="religious-belief-should-not-be-null">Religious Belief should not be Null</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show details of those applicants where religious belief is not populated.</p>
+<p class="pdf-section-label">Filters</p>
+<p>Applicant Religious Belief is Null</p>
+<p class="pdf-section-label">Data Items</p>
+<p>Applicant Number</p>
+<p>Religious Belief</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_036.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:248px;height:auto;" /></p>
+<h2 id="missing-information">Missing Information</h2>
+<p class="pdf-section-label">Prompts</p>
+<p>Organisation</p>
+<p>Assignment Category</p>
+<p>Assignment Status</p>
+<p>Staff Group</p>
+<p>Person Type</p>
+<p>Employee Person Type</p>
+<p>Location</p>
+<p>Payroll Name</p>
+<p>Pay Scale</p>
+<p>Paypoint</p>
+<p>Primary Assignments Only</p>
+<p>Latest Start Date Between</p>
+<h3 id="missing-equality-and-diversity-information">Missing Equality and Diversity Information</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis enables users to identify where an employee has missing Equality &amp; Diversity Information in ESR.</p>
+<p class="pdf-section-label">Data Items</p>
+<table>
+<tbody>
+<tr class="odd">
+<td>Latest Start Date</td>
+<td>Religious Belief</td>
+</tr>
+<tr class="even">
+<td>Employee Name</td>
+<td>Sexual Orientation</td>
+</tr>
+<tr class="odd">
+<td>Employee Number</td>
+<td>Ethnic Origin</td>
+</tr>
+<tr class="even">
+<td>Nationality</td>
+<td>Disability Category</td>
+</tr>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_037.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
+<h3 id="missing-information-1">Missing Information</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis enables users to identify where an employee has missing non-Equality and Diversity information in ESR.</p>
+<p class="pdf-section-label">Data Items</p>
+<table>
+<tbody>
+<tr class="odd">
+<td>Latest Start Date</td>
+<td>Assignment Status</td>
+</tr>
+<tr class="even">
+<td>Employee Name</td>
+<td>Assignment Category</td>
+</tr>
+<tr class="odd">
+<td>Employee Number</td>
+<td>Fixed Term Temp Cont End Date</td>
+</tr>
+<tr class="even">
+<td>NI Number</td>
+<td>Organisation Name</td>
+</tr>
+<tr class="odd">
+<td>Employee Birth Date</td>
+<td>Position Name</td>
+</tr>
+<tr class="even">
+<td>Date of Birth Verified</td>
+<td>Contract Hours</td>
+</tr>
+<tr class="odd">
+<td>Person Type</td>
+<td>Spinal Point</td>
+</tr>
+<tr class="even">
+<td>Employee Person Type</td>
+<td>Payroll Name</td>
+</tr>
+<tr class="odd">
+<td>CSD 1 Week</td>
+<td>Primary Assignment</td>
+</tr>
+<tr class="even">
+<td>CSD 3 Months</td>
+<td>Paypoint</td>
+</tr>
+<tr class="odd">
+<td>CSD 12 Months</td>
+<td>Location</td>
+</tr>
+<tr class="even">
+<td>Aggregate Service Days</td>
+<td>Address Line 1</td>
+</tr>
+<tr class="odd">
+<td>Aggregate Service Years</td>
+<td>Address Line 2</td>
+</tr>
+<tr class="even">
+<td>NHS OMP Scheme</td>
+<td>Address Line 3</td>
+</tr>
+<tr class="odd">
+<td>NHS OSP Scheme</td>
+<td>Town or City</td>
+</tr>
+<tr class="even">
+<td>Assignment Number</td>
+<td>Postal Code</td>
+</tr>
+<tr class="odd">
+<td>Supervisor</td>
+<td>Country</td>
+</tr>
+<tr class="even">
+<td>Recruitment Source</td>
+<td>Employee Email Address</td>
+</tr>
+<tr class="odd">
+<td>NHS Org Recruitment Source</td>
+<td></td>
+</tr>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0236/img_038.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
               
             </div>
           </div><footer>
     <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
         <a href="../Qualifications%20Dashboard/index.html" class="btn btn-neutral float-left" title="Qualifications Dashboard"><span class="icon icon-circle-arrow-left"></span> Previous</a>
-        <a href="../Staff%20Movements%20Dashboard/index.html" class="btn btn-neutral float-right" title="Staff Movements Dashboard">Next <span class="icon icon-circle-arrow-right"></span></a>
+        <a href="../Staff%20in%20Post%20Dashboard/index.html" class="btn btn-neutral float-right" title="Staff in Post Dashboard">Next <span class="icon icon-circle-arrow-right"></span></a>
     </div>
 
   <hr/>
@@ -1520,7 +1713,7 @@ no applications against them) as at an effective date (default: Today).</p>
       <span><a href="../Qualifications%20Dashboard/index.html" style="color: #fcfcfc">&laquo; Previous</a></span>
     
     
-      <span><a href="../Staff%20Movements%20Dashboard/index.html" style="color: #fcfcfc">Next &raquo;</a></span>
+      <span><a href="../Staff%20in%20Post%20Dashboard/index.html" style="color: #fcfcfc">Next &raquo;</a></span>
     
   </span>
 </div>

@@ -11,7 +11,6 @@
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/github.min.css" />
     
       <script>
-        // Current page data
         var mkdocs_page_name = "Absence Analysis Dashboard";
         var mkdocs_page_input_path = "Absence Analysis Dashboard.md";
         var mkdocs_page_url = null;
@@ -37,6 +36,10 @@
       </div>
 
       <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Dashboard%20Index/index.html">Welcome to the ESRBI Online Dashboard Guide</a>
+                </li>
+              </ul>
               <ul class="current">
                 <li class="toctree-l1 current"><a class="reference internal current" href="index.html">Absence Analysis Dashboard</a>
     <ul class="current">
@@ -46,21 +49,27 @@
     </li>
         </ul>
     </li>
-    <li class="toctree-l2"><a class="reference internal" href="#absence-entryend-tab">Absence Entry/End Tab</a>
+    <li class="toctree-l2"><a class="reference internal" href="#absence-entry-end-tab">Absence Entry/End Tab</a>
         <ul>
-    <li class="toctree-l3"><a class="reference internal" href="#average-time-to-enterend-absence-timeline">Average Time to Enter/End Absence - Timeline</a>
+    <li class="toctree-l3"><a class="reference internal" href="#average-time-to-enter-end-absence-timeline">Average Time to Enter/End Absence - Timeline</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#percentage-of-absence-enteredended-within-x-days">Percentage of Absence Entered/Ended Within X Days</a>
+    <li class="toctree-l3"><a class="reference internal" href="#percentage-of-absence-entered-ended-within-x-days">Percentage of Absence Entered/Ended Within X Days</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#percentage-of-absence-enteredended-within-x-days-timeline">Percentage of Absence Entered/Ended Within X Days - Timeline</a>
+    <li class="toctree-l3"><a class="reference internal" href="#percentage-of-absence-entered-ended-within-x-days-timeline">Percentage of Absence Entered/Ended Within X Days - Timeline</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#absence-entryending-detail">Absence Entry/Ending Detail</a>
+    <li class="toctree-l3"><a class="reference internal" href="#absence-entry-ending-detail">Absence Entry/Ending Detail</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#absence-entryending-analysis">Absence Entry/Ending Analysis</a>
+    <li class="toctree-l3"><a class="reference internal" href="#absence-entry-ending-analysis">Absence Entry/Ending Analysis</a>
     </li>
         </ul>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#without-absence-tab">Without Absence Tab</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#assignment">Assignment</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#employee">Employee</a>
+    </li>
+        </ul>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#maternity-tab">Maternity Tab</a>
         <ul>
@@ -76,11 +85,13 @@
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#fte-lost-by-age-band">FTE Lost % by Age Band</a>
     </li>
-    <li class="toctree-l3"><a class="reference internal" href="#absence-trend-by-sickness-reasons">Absence Trend by Sickness Reason(s)</a>
+    <li class="toctree-l3"><a class="reference internal" href="#absence-trend-by-sickness-reason-s">Absence Trend by Sickness Reason(s)</a>
     </li>
         </ul>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#headroom-analysis-tab">Headroom Analysis Tab</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#annual-leave-booking-method-tab">Annual Leave Booking Method Tab</a>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#approaching-half-or-nil-pay-tab">Approaching Half or Nil Pay Tab</a>
         <ul>
@@ -102,11 +113,11 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Appraisals%20and%20PMP%20Dashboard/index.html">Appraisals and PMP Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../Appraisals%20and%20PMP%20Dashboard/index.html">Appraisals and PMP Dashboard</a>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Assignment%20Changes%20Dashboard/index.html">Assignment Changes Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../Assignment%20Changes%20Dashboard/index.html">Assignment Changes Dashboard</a>
                 </li>
               </ul>
               <ul>
@@ -114,7 +125,7 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Care%20Certificate%20Dashboard/index.html">Care Certificate Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../Care%20Certificate%20Dashboard/index.html">Care Certificate Dashboard</a>
                 </li>
               </ul>
               <ul>
@@ -134,10 +145,6 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1"><a class="reference internal" href="../Dashboard%20Index/index.html">Welcome to the ESRBI Online Dashboard Guide</a>
-                </li>
-              </ul>
-              <ul>
                 <li class="toctree-l1"><a class="reference internal" href="../Data%20Quality%20Dashboard/index.html">Data Quality Dashboard</a>
                 </li>
               </ul>
@@ -146,7 +153,7 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Education%20and%20Learning%20Dashboard/index.html">Education and Learning Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../Education%20and%20Learning%20Dashboard/index.html">Education and Learning Dashboard</a>
                 </li>
               </ul>
               <ul>
@@ -186,7 +193,7 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../National%20Returns%20Dashboard/index.html">National Returns Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../National%20Returns%20Dashboard/index.html">National Returns Dashboard</a>
                 </li>
               </ul>
               <ul>
@@ -222,23 +229,27 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Staff%20Movements%20Dashboard/index.html">Staff Movements Dashboard</a>
-                </li>
-              </ul>
-              <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Staff%20Movements%20Monitoring%20Dashboard/index.html">Staff Movements Monitoring Dashboard</a>
-                </li>
-              </ul>
-              <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Staff%20Requirements%20Dashboard/index.html">Staff Requirements Dashboard</a>
-                </li>
-              </ul>
-              <ul>
                 <li class="toctree-l1"><a class="reference internal" href="../Staff%20in%20Post%20Dashboard/index.html">Staff in Post Dashboard</a>
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Travel%20And%20Subsistence%20Dashboard/index.html">Travel And Subsistence Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../Staff%20Movements%20Dashboard/index.html">Staff Movements Dashboard</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Staff%20Movements%20Dashboard%20-%20Bank%20Adjusted/index.html">Staff Movements Dashboard - Bank Adjusted</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Staff%20Movements%20Monitoring%20Dashboard/index.html">Staff Movements Monitoring Dashboard</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Staff%20Requirements%20Dashboard/index.html">Staff Requirements Dashboard</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Travel%20And%20Subsistence%20Dashboard/index.html">Travel And Subsistence Dashboard</a>
                 </li>
               </ul>
               <ul>
@@ -250,11 +261,15 @@
                 </li>
               </ul>
               <ul>
-                <li class="toctree-l1 unarchived-nav-item"><a class="reference internal" href="../Workforce%20Information%20Verifier%20Dashboard/index.html">Workforce Information Verifier Dashboard</a>
+                <li class="toctree-l1"><a class="reference internal" href="../Workforce%20Information%20Verifier%20Dashboard/index.html">Workforce Information Verifier Dashboard</a>
                 </li>
               </ul>
               <ul>
                 <li class="toctree-l1"><a class="reference internal" href="../Workforce%20Profile%20Dashboard/index.html">Workforce Profile Dashboard</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../Standard%20%28Non-BI%29%20Reports%20Guide/index.html">Standard (Non-BI) Reports Guide</a>
                 </li>
               </ul>
       </div>
@@ -281,13 +296,10 @@
             <div class="section" itemprop="articleBody">
               
 <h1 id="absence-analysis-dashboard">Absence Analysis Dashboard</h1>
-<p>Description</p>
-<p>This dashboard is designed to contain analyses relating to all types of
-absence. Please note that on this dashboard organisation prompts will
-return all organisations that existed within the period to enable users
-to select organisations that were used in the past to enable
-retrospective reporting.</p>
-<p>Allocation</p>
+<div class="pdf-meta-bar"><strong>ESR-NHS0247</strong> &middot; Version 16.0 &middot; Last Updated: January 2026 &middot; <a href="../PDFs/ESR-NHS0247%20-%20Guide%20to%20ESRBI%20Absence%20Analysis%20Dashboard.pdf" target="_blank" rel="noopener">Open Source PDF</a></div>
+<p class="pdf-section-label">Description</p>
+<p>This dashboard is designed to contain analyses relating to all types of absence. Please note that on this dashboard organisation prompts will return all organisations that existed within the period to enable users to select organisations that were used in the past to enable retrospective reporting.</p>
+<p class="pdf-section-label">Allocation</p>
 <p>This dashboard is available to the following URPs:</p>
 <p>XXX Absence Administration</p>
 <p>XXX Absence Management (Read Only)</p>
@@ -304,50 +316,32 @@ retrospective reporting.</p>
 <p>XXX Supervisor Self Service</p>
 <p>XXX Supervisor Self Service (Limited Access)</p>
 <h2 id="absence-trending-tab">Absence Trending Tab</h2>
-<p>This tab aims to show trends of absence in the organisation. The first
-analysis shows the monthly absence rate (% of FTE Lost) over a number of
-years enabling organisations to compare absence rates and seasonal
-trends year to year.</p>
-<p><strong>Please Note:</strong> This analysis has an optional Target measure to allow
-users to see the year on year performance against a set target.</p>
-<p>View Selectors:</p>
+<p>This tab aims to show trends of absence in the organisation. The first analysis shows the monthly absence rate (% of FTE Lost) over a number of years enabling organisations to compare absence rates and seasonal trends year to year.</p>
+<p>Please Note: This analysis has an optional Target measure to allow users to see the year on year performance against a set target.</p>
+<p class="pdf-section-label">View Selectors:</p>
 <p>Line Graph (Default)</p>
 <p>Pivot Table</p>
-<p>Example Screenshot</p>
-<p><img src="../25/media/image2.png"
-style="width:5.71667in;height:3.06667in" /></p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_001.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:547px;height:auto;" /></p>
 <h3 id="absences-by-day-of-month">Absences by Day of Month</h3>
-<p>This analysis shows (by default) the previous 12 months of absence
-grouped by month and the day in the month in a calendar-style view. For
-example if an absence starts from 1<sup>st</sup> July and ends on
-31<sup>st</sup>, then all the 31 cells of that month would show a '1'.
-The analysis also shows the number of absences occurring on each day of
-the week. For example, if an absence started on the first day of the
-week (Sunday by default) and ran for 7 days, then all the 7 cells of
-that week would show a ‘1’.</p>
-<p>The analysis contains prompts for the start and end date, as well as a
-prompt for the user to update the number of days to be highlighted
-within the Absences by Day of Month view (default of 30). Please note
-that the Absences by Day of Week view has been designed to highlight
-each week's Highest (Red) and Lowest (Green) absences by default.</p>
-<p>View Selectors:</p>
+<p>This analysis shows (by default) the previous 12 months of absence grouped by month and the day in the month in a calendar-style view. For example if an absence starts from 1st July and ends on 31st, then all the 31 cells of that month would show a &#x27;1&#x27;. The analysis also shows the number of absences occurring on each day of the week. For example, if an absence started on the first day of the week (Sunday by default) and ran for 7 days, then all the 7 cells of that week would show a ‘1’.</p>
+<p>The analysis contains prompts for the start and end date, as well as a prompt for the user to update the number of days to be highlighted within the Absences by Day of Month view (default of 30). Please note that the Absences by Day of Week view has been designed to highlight each week&#x27;s Highest (Red) and Lowest (Green) absences by default.</p>
+<p class="pdf-section-label">View Selectors:</p>
 <p>Absences by Day of Month (default)</p>
 <p>Absences by Day of Week</p>
-<p>Example Screenshot</p>
-<p><img src="../25/media/image3.png"
-style="width:6.26806in;height:2.61376in" /></p>
-<h2 id="absence-entryend-tab">Absence Entry/End Tab</h2>
-<p>Description</p>
-<p>This tab of the absence dashboard is designed to display a number of
-analyses related to Absence Entry.</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_002.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
+<h2 id="absence-entry-end-tab">Absence Entry/End Tab</h2>
+<p class="pdf-section-label">Description</p>
+<p>This tab of the absence dashboard is designed to display a number of analyses related to Absence Entry.</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Organisation</p>
 <p>Absence Category</p>
 <p>Absence Type (default value of ‘Sickness’)</p>
 <p>Absence Reason</p>
 <p>Date From (default value of first day of month from 12 months ago)</p>
 <p>Date To (default value of last day of Last Month)</p>
-<p>Person Type(s) (default values 'Employee', 'Employee and Applicant')</p>
+<p>Person Type(s) (default values &#x27;Employee&#x27;, &#x27;Employee and Applicant&#x27;)</p>
 <p>Employee Person Type(s)</p>
 <p>Assignment Category</p>
 <p>Staff Group</p>
@@ -358,103 +352,80 @@ analyses related to Absence Entry.</p>
 <p>Organisation Level 1-13</p>
 <p>Interface Flag</p>
 <p>* Target Entry/End Time (Days)</p>
-<h3 id="average-time-to-enterend-absence-timeline">Average Time to Enter/End Absence - Timeline</h3>
-<p>Description</p>
-<p>This analysis is designed to show the average time taken from when an
-absence occurred to when the absence was entered in Days by Month. By
-default it is set to the previous 12 months.</p>
-<p>Data Items</p>
+<h3 id="average-time-to-enter-end-absence-timeline">Average Time to Enter/End Absence - Timeline</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show the average time taken from when an absence occurred to when the absence was entered in Days by Month. By default it is set to the previous 12 months.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<colgroup>
-<col style="width: 49%" />
-<col style="width: 50%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Title</th>
-<th>Description</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
-<td>Time to Enter Absence</td>
-<td>"Absence Attributes"."Absence Time to Enter"</td>
+<td>Title</td>
+<td>Description</td>
 </tr>
 <tr class="even">
-<td>Time to End Absence</td>
-<td>"Absence Attributes"."Absence Time to End"</td>
+<td>Time to Enter Absence</td>
+<td>&quot;Absence Attributes&quot;.&quot;Absence Time to Enter&quot;</td>
 </tr>
 <tr class="odd">
+<td>Time to End Absence</td>
+<td>&quot;Absence Attributes&quot;.&quot;Absence Time to End&quot;</td>
+</tr>
+<tr class="even">
 <td>Org Level (1-13)</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Month</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image4.png"
-style="width:4.49634in;height:2.62407in" /></p>
-<p>Views</p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_003.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:430px;height:auto;" /></p>
+<p class="pdf-section-label">Views</p>
 <p>Enter – Line Graph (default)</p>
 <p>Enter – Pivot Table</p>
 <p>Enter – Table</p>
 <p>End – Line Graph (default)</p>
 <p>End – Pivot Table</p>
 <p>End – Table</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Org Level</p>
-<p>Actions</p>
+<p class="pdf-section-label">Actions</p>
 <p>None</p>
-<h3 id="percentage-of-absence-enteredended-within-x-days">Percentage of Absence Entered/Ended Within <em>X</em> Days</h3>
-<p>Description</p>
-<p>This analysis is designed to show the percentage of Absence entered and
-not entered within a set number of days. The number of days can be set
-using the available slider.</p>
-<p>Data Items</p>
+<h3 id="percentage-of-absence-entered-ended-within-x-days">Percentage of Absence Entered/Ended Within X Days</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show the percentage of Absence entered and not entered within a set number of days. The number of days can be set using the available slider.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<colgroup>
-<col style="width: 49%" />
-<col style="width: 50%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Title</th>
-<th>Description</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
-<td>Time to Enter Absence</td>
-<td>"Absence Attributes"."Absence Time to Enter"</td>
+<td>Title</td>
+<td>Description</td>
 </tr>
 <tr class="even">
-<td>Time to End Absence</td>
-<td>"Absence Attributes"."Absence Time to End"</td>
+<td>Time to Enter Absence</td>
+<td>&quot;Absence Attributes&quot;.&quot;Absence Time to Enter&quot;</td>
 </tr>
 <tr class="odd">
+<td>Time to End Absence</td>
+<td>&quot;Absence Attributes&quot;.&quot;Absence Time to End&quot;</td>
+</tr>
+<tr class="even">
 <td># Absence Occurences</td>
 <td></td>
 </tr>
-<tr class="even">
-<td>Percentage of Absence Occurrences</td>
-<td>"Absence Facts"."# Absence Occurrences" / CAST(SUM("Absence
-Facts"."# Absence Occurrences" BY "Time"."Month") AS DOUBLE) * 100</td>
-</tr>
 <tr class="odd">
+<td>Percentage of Absence Occurrences</td>
+<td>&quot;Absence Facts&quot;.&quot;# Absence Occurrences&quot; / CAST(SUM(&quot;Absence Facts&quot;.&quot;# Absence Occurrences&quot; BY &quot;Time&quot;.&quot;Month&quot;) AS DOUBLE) * 100</td>
+</tr>
+<tr class="even">
 <td>Month</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image5.png"
-style="width:4.3057in;height:2.51514in" /></p>
-<p>Views</p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_004.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:412px;height:auto;" /></p>
+<p class="pdf-section-label">Views</p>
 <p>Enter – Bar Graph (default)</p>
 <p>Enter – Pivot Table</p>
 <p>Enter – Table</p>
@@ -463,52 +434,40 @@ style="width:4.3057in;height:2.51514in" /></p>
 <p>End – Pivot Table</p>
 <p>End – Table</p>
 <p>End – Area Graph</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Target Entry Time (Days)</p>
-<p>Actions</p>
+<p class="pdf-section-label">Actions</p>
 <p>None</p>
-<h3 id="percentage-of-absence-enteredended-within-x-days-timeline">Percentage of Absence Entered/Ended Within <em>X</em> Days - Timeline</h3>
-<p>Description</p>
-<p>This analysis is designed to show the percentage of Absence entered
-within a set number of days and is linked to the Absence Entry Detail
-analysis allowing the user to click on a value and update the Absence
-Entry Detail. The number of days can be set using the available slider.</p>
-<p>Data Items</p>
+<h3 id="percentage-of-absence-entered-ended-within-x-days-timeline">Percentage of Absence Entered/Ended Within X Days - Timeline</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show the percentage of Absence entered within a set number of days and is linked to the Absence Entry Detail analysis allowing the user to click on a value and update the Absence Entry Detail. The number of days can be set using the available slider.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<colgroup>
-<col style="width: 49%" />
-<col style="width: 50%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Title</th>
-<th>Description</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
-<td>Time to Enter Absence</td>
-<td>"Absence Attributes"."Absence Time to Enter"</td>
+<td>Title</td>
+<td>Description</td>
 </tr>
 <tr class="even">
-<td>Time to End Absence</td>
-<td>"Absence Attributes"."Absence Time to End"</td>
+<td>Time to Enter Absence</td>
+<td>&quot;Absence Attributes&quot;.&quot;Absence Time to Enter&quot;</td>
 </tr>
 <tr class="odd">
+<td>Time to End Absence</td>
+<td>&quot;Absence Attributes&quot;.&quot;Absence Time to End&quot;</td>
+</tr>
+<tr class="even">
 <td># Absence Occurences</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Month</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image6.png"
-style="width:5.96109in;height:2.48379in" /></p>
-<p>Views</p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_005.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:571px;height:auto;" /></p>
+<p class="pdf-section-label">Views</p>
 <p>Enter – Bar Graph</p>
 <p>Enter – Pivot Table</p>
 <p>Enter – Table</p>
@@ -517,517 +476,508 @@ style="width:5.96109in;height:2.48379in" /></p>
 <p>End – Pivot Table</p>
 <p>End – Table</p>
 <p>End – Line Graph (default)</p>
-<p>Prompts</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Target Entry Time (Days)</p>
-<p>Actions</p>
+<p class="pdf-section-label">Actions</p>
 <p>Select a value to update detail analysis</p>
-<h3 id="absence-entryending-detail">Absence Entry/Ending Detail</h3>
-<p>Description</p>
-<p>This analysis is designed to show the detail of each absence occurrence
-as selected using the Percentage of Absence Entered Within <em>X</em> Days
-analysis.</p>
-<p>Data Items</p>
+<h3 id="absence-entry-ending-detail">Absence Entry/Ending Detail</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show the detail of each absence occurrence as selected using the Percentage of Absence Entered Within X Days analysis.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<colgroup>
-<col style="width: 40%" />
-<col style="width: 59%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Title</th>
-<th>Description</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Title</td>
+<td>Description</td>
+</tr>
+<tr class="even">
 <td>Employee Number</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Employee Name</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Absence Entered Date</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Absence Start Date</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Absence End Date</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Absence End Entered Date</td>
-<td>"Absence Attributes"."Absence End Date Entered Date"</td>
+<td>&quot;Absence Attributes&quot;.&quot;Absence End Date Entered Date&quot;</td>
+</tr>
+<tr class="even">
+<td>Days to Enter</td>
+<td>&quot;Absence Attributes&quot;.&quot;Absence Time to Enter&quot;</td>
 </tr>
 <tr class="odd">
-<td>Days to Enter</td>
-<td>"Absence Attributes"."Absence Time to Enter"</td>
-</tr>
-<tr class="even">
 <td>Days to End</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Interface Flag</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image7.png"
-style="width:6.26806in;height:2.15208in"
-alt="A screenshot of a computer Description automatically generated" /></p>
-<p>Actions</p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_006.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
+<p class="pdf-section-label">Actions</p>
 <p>None</p>
-<h3 id="absence-entryending-analysis">Absence Entry/Ending Analysis</h3>
-<p>Description</p>
-<p>This analysis is designed to identify absences where employee pay may be
-affected. Absences are restricted to sickness, maternity, and unpaid
-leave.</p>
-<p>Prompts</p>
+<h3 id="absence-entry-ending-analysis">Absence Entry/Ending Analysis</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to identify absences where employee pay may be affected. Absences are restricted to sickness, maternity, and unpaid leave.</p>
+<p class="pdf-section-label">Prompts</p>
 <p>Absence Entered &gt;=</p>
 <p>Absence End Date Entered &gt;=</p>
 <p>Period End Date &lt;=</p>
 <p>Effective Date</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 49%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Title</th>
-<th>Description</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Title</td>
+<td>Description</td>
+</tr>
+<tr class="even">
 <td>Organisation</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Employee Name</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Employee Number</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Assignment Number</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Email Address</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Primary Assignment Flag</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Supervisor Name</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Supervisor Email Address</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Absence Type</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Absence Reason</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Interface Flag</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Absence Start Date</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Absence End Date</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Absence Entered Date</td>
 <td>The date the absence is entered in ESR</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Absence End Date Entered Date</td>
 <td>The date the absence end date is entered in ESR</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Sickness Absence Half Pay Start Date</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Sickness Absence Nil Pay Start Date</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image8.png"
-style="width:6.26806in;height:1.23611in"
-alt="A screenshot of a computer Description automatically generated" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_007.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h2 id="without-absence-tab">Without Absence Tab</h2>
-<p>Description</p>
-<p>This tab is designed to give the details of assignments that have not
-had an absence during a period. A summary graph also shows a count of
-assignments with and without an absence during the period.</p>
-<p>Prompts:</p>
+<p class="pdf-section-label">Description</p>
+<p>This tab is designed to give the details of assignments and employees that have not had an absence during a period</p>
+<p class="pdf-section-label">Prompts:</p>
 <p>Absence Type (Default: Sickness)</p>
 <p>Absence Category (Default: All Column Values)</p>
 <p>Absence Reason(Default: All Column Values)</p>
 <p>Date Between (Default: Previous 12 full months)</p>
-<p>Data Items</p>
+<p>Effective Date (Default: Current Date)</p>
+<h3 id="assignment">Assignment</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to give the details of assignments that have not had an absence during a period with the data presented at both summary and detail levels.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<colgroup>
-<col style="width: 49%" />
-<col style="width: 50%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Assignment Number</th>
-<th>Organisation</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Assignment Number</td>
+<td>Org Cost Centre Level 1-12</td>
+</tr>
+<tr class="even">
 <td>Employee Number</td>
+<td>Organisation</td>
+</tr>
+<tr class="odd">
+<td>Employee Name</td>
 <td>Pay Scale</td>
 </tr>
 <tr class="even">
-<td>Employee Name</td>
+<td>Position Title</td>
 <td>Latest Start Date</td>
 </tr>
 <tr class="odd">
-<td>Position Title</td>
+<td>Org Level 1-13</td>
 <td>Staff Group</td>
+</tr>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_008.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
+<h3 id="employee">Employee</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to give the details of employes that have not had an absence during a period with the data presented at both summary and detail levels.</p>
+<p class="pdf-section-label">Data Items</p>
+<table>
+<tbody>
+<tr class="odd">
+<td>Employee Number</td>
+<td>Organisation</td>
+</tr>
+<tr class="even">
+<td>Employee Name</td>
+<td>Pay Scale</td>
+</tr>
+<tr class="odd">
+<td>Position Title</td>
+<td>Latest Start Date</td>
 </tr>
 <tr class="even">
 <td>Org Level 1-13</td>
-<td>Org Cost Centre Level 1-12</td>
+<td>Staff Group</td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image9.png"
-style="width:6.26806in;height:3.50703in" /></p>
+<tr class="odd">
+<td>Org Cost Centre Level 1-12</td>
+<td></td>
+</tr>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_009.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h2 id="maternity-tab">Maternity Tab</h2>
-<p>Description</p>
-<p>This tab is designed to give details of staff currently on Maternity
-Leave and staff recently returned from Maternity Leave.</p>
-<p>Prompts:</p>
+<p class="pdf-section-label">Description</p>
+<p>This tab is designed to give details of staff currently on Maternity Leave and staff recently returned from Maternity Leave.</p>
+<p class="pdf-section-label">Prompts:</p>
 <p>Days ago (Mat Returnees) (Default 90)</p>
 <h3 id="staff-currently-on-maternity-leave">Staff currently on Maternity leave</h3>
-<p>Description</p>
-<p>This analysis is designed to give a detailed view of staff currently on
-Maternity Leave based on an Absence Type of Maternity. It also
-highlights where Assignment Status has not been set to Maternity &amp;
-Adoption.</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to give a detailed view of staff currently on Maternity Leave based on an Absence Type of Maternity. It also highlights where Assignment Status has not been set to Maternity &amp; Adoption.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<colgroup>
-<col style="width: 49%" />
-<col style="width: 50%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Contract Hours</th>
-<th>Assignment</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Contract Hours</td>
+<td>Assignment</td>
+</tr>
+<tr class="even">
 <td>Employee Name</td>
 <td>Organisation</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Position Title</td>
 <td>Role</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Pay Scale</td>
 <td>FTE</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Assignment Category</td>
 <td>Assignment Status</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Absence Start Date</td>
 <td>Expected Date of Return</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Due Date</td>
 <td>Intends to Return</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>KIT Days</td>
 <td>Number of KIT Days</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Contract End Date</td>
 <td>Primary Assignment</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Calendar Days Taken</td>
 <td>Days Left</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Staff Group</td>
 <td>Organisation Level 1-13</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Risk Assessment Date</td>
 <td>Pay Step Date</td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image10.png"
-style="width:6.26806in;height:2.01569in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_010.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h3 id="staff-recently-returned-from-maternity-leave">Staff Recently Returned from Maternity Leave</h3>
-<p>Description</p>
-<p>This analysis is designed to give a detailed view of staff recently
-returned from Maternity Leave based on an Absence Type of Maternity.</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to give a detailed view of staff recently returned from Maternity Leave based on an Absence Type of Maternity.</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<colgroup>
-<col style="width: 49%" />
-<col style="width: 50%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Contract Hours</th>
-<th>Assignment</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Contract Hours</td>
+<td>Assignment</td>
+</tr>
+<tr class="even">
 <td>Employee Name</td>
 <td>Organisation</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Position Title</td>
 <td>Role</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Pay Scale</td>
 <td>FTE</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Assignment Category</td>
 <td>Number of KIT Days</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Absence Start Date</td>
 <td>Primary Assignment</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Staff Group</td>
 <td>Organisation Level 1-13</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Risk Assessment Date</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image11.png"
-style="width:6.26806in;height:1.85095in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_011.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h2 id="reason-analysis-tab">Reason Analysis Tab</h2>
-<p>Description</p>
-<p>This page of the dashboard contains two analyses, both designed to show
-a range of absence measures by absence reason, grouped by a range of
-items including Age band, Job Role and Staff Group. Measures included
-are FTE Lost, FTE Lost %, Number of Absence Occurrences, Headcount and
-Assignment Count.</p>
+<p class="pdf-section-label">Description</p>
+<p>This page of the dashboard contains two analyses, both designed to show a range of absence measures by absence reason, grouped by a range of items including Age band, Job Role and Staff Group. Measures included are FTE Lost, FTE Lost %, Number of Absence Occurrences, Headcount and Assignment Count.</p>
 <h3 id="reason-analysis">Reason Analysis</h3>
-<p>Description</p>
-<p>This analysis is designed to show a range of absence measures by absence
-reason, grouped by Age Band, Staff Group, Job Role, Occupation Code,
-Long-Term/ Short-Term or Org L1-6. Measures included are FTE Lost, #
-Absence Occurrences, FTE Lost % by Reason, Headcount and Assignment
-Count.</p>
-<p>View Selectors:</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to show a range of absence measures by absence reason, grouped by Age Band, Staff Group, Job Role, Occupation Code, Long-Term/ Short-Term or Org L1-6. Measures included are FTE Lost, # Absence Occurrences, FTE Lost % by Reason, Headcount and Assignment Count.</p>
+<p class="pdf-section-label">View Selectors:</p>
 <p>Pivot Table (Default)</p>
 <p>Pivot Table (Including L2 Reason)</p>
 <p>Graph</p>
 <p>Tree-map (FTE Lost)</p>
-<p>Action Links:</p>
+<p class="pdf-section-label">Action Links:</p>
 <p>None</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<colgroup>
-<col style="width: 49%" />
-<col style="width: 50%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Age Band</th>
-<th>Staff Group</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Age Band</td>
+<td>Staff Group</td>
+</tr>
+<tr class="even">
 <td>Job Role</td>
 <td>Occupation Code</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Long Term/ Short Term</td>
 <td>Absence Reason</td>
 </tr>
+<tr class="even">
+<td>FTE Lost</td>
+<td># Absence Occurrences</td>
+</tr>
+<tr class="odd">
+<td>FTE Lost % by Reason</td>
+<td>Headcount</td>
+</tr>
+<tr class="even">
+<td>Assignment Count</td>
+<td>Organisation Level 1-8</td>
+</tr>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_012.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
+<h3 id="fte-lost-by-age-band">FTE Lost % by Age Band</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is similar to the Reason analysis above, but returns Total FTE Lost as a percentage by Age Band rather than Absence Reason.</p>
+<p class="pdf-section-label">View Selectors:</p>
+<p>Graph (Default)</p>
+<p>Pivot Table</p>
+<p class="pdf-section-label">Data Items</p>
+<table>
+<tbody>
+<tr class="odd">
+<td>FTE Lost % by Reason</td>
+<td>Age Band</td>
+</tr>
+<tr class="even">
+<td>Absence Reason</td>
+<td></td>
+</tr>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_013.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
+<h3 id="absence-trend-by-sickness-reason-s">Absence Trend by Sickness Reason(s)</h3>
+<p class="pdf-section-label">Description</p>
+<p>This analysis is designed to return a timeline of absence measures grouped by Sickness Absence Reason (S10, S98-99 by default) and based on a user defined period (3yrs by default). Users are able to plot one or more sickness reasons as required, enabling them to compare reasons against each other. Measures included are FTE Lost, # Absence Occurrences and FTE Lost % by Reason.</p>
+<p class="pdf-section-label">Prompts:</p>
+<p>Date Between</p>
+<p>Sickness Reason(s)</p>
+<p class="pdf-section-label">View Selectors:</p>
+<p>Line Graph (Default)</p>
+<p>Area Graph</p>
+<p>Pivot Table</p>
+<p class="pdf-section-label">Action Links:</p>
+<p>None</p>
+<p class="pdf-section-label">Data Items</p>
+<table>
+<tbody>
 <tr class="odd">
 <td>FTE Lost</td>
 <td># Absence Occurrences</td>
 </tr>
 <tr class="even">
 <td>FTE Lost % by Reason</td>
-<td>Headcount</td>
-</tr>
-<tr class="odd">
-<td>Assignment Count</td>
-<td>Organisation Level 1-8</td>
-</tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image12.png"
-style="width:6.26806in;height:3.21305in" /></p>
-<h3 id="fte-lost-by-age-band">FTE Lost % by Age Band</h3>
-<p>Description</p>
-<p>This analysis is similar to the Reason analysis above, but returns Total
-FTE Lost as a percentage by Age Band rather than Absence Reason.</p>
-<p>View Selectors:</p>
-<p>Graph (Default)</p>
-<p>Pivot Table</p>
-<p>Data Items</p>
-<table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 49%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>FTE Lost % by Reason</th>
-<th>Age Band</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Absence Reason</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image13.png"
-style="width:6.26806in;height:2.18244in" /></p>
-<h3 id="absence-trend-by-sickness-reasons">Absence Trend by Sickness Reason(s)</h3>
-<p>Description</p>
-<p>This analysis is designed to return a timeline of absence measures
-grouped by Sickness Absence Reason (S10, S98-99 by default) and based on
-a user defined period (3yrs by default). Users are able to plot one or
-more sickness reasons as required, enabling them to compare reasons
-against each other. Measures included are FTE Lost, # Absence
-Occurrences and FTE Lost % by Reason.</p>
-<p>Prompts:</p>
-<p>Date Between</p>
-<p>Sickness Reason(s)</p>
-<p>View Selectors:</p>
-<p>Line Graph (Default)</p>
-<p>Area Graph</p>
-<p>Pivot Table</p>
-<p>Action Links:</p>
-<p>None</p>
-<p>Data Items</p>
-<table>
-<colgroup>
-<col style="width: 49%" />
-<col style="width: 50%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>FTE Lost</th>
-<th># Absence Occurrences</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>FTE Lost % by Reason</td>
-<td></td>
-</tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image14.png"
-style="width:6.26806in;height:3.1501in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_014.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h2 id="headroom-analysis-tab">Headroom Analysis Tab</h2>
-<p>Description</p>
-<p>This analysis returns total Absence FTE % for all Absence Types against
-a user defined Headroom figure. Results are broken down by month and a
-narrative is provided above the main Graph which explains the difference
-between the total Absence FTE % and the Headroom figure entered.</p>
-<p>Please note that users will be prompted to enter a Headroom figure using
-the Headroom prompt before they can view any results.</p>
-<p>View Selectors:</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis returns total Absence FTE % for all Absence Types against a user defined Headroom figure. Results are broken down by month and a narrative is provided above the main Graph which explains the difference between the total Absence FTE % and the Headroom figure entered.</p>
+<p>Please note that users will be prompted to enter a Headroom figure using the Headroom prompt before they can view any results.</p>
+<p class="pdf-section-label">View Selectors:</p>
 <p>Graph (Default)</p>
 <p>Pivot Table</p>
-<p>Prompts:</p>
+<p class="pdf-section-label">Prompts:</p>
 <p>Absence Type (Default: All Column Values)</p>
 <p>*Headroom</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 49%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Abence Type</th>
-<th>Month</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Abence Type</td>
+<td>Month</td>
+</tr>
+<tr class="even">
 <td>Absence FTE %</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image15.png"
-style="width:6.26806in;height:3.62607in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_015.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
+<h2 id="annual-leave-booking-method-tab">Annual Leave Booking Method Tab</h2>
+<p class="pdf-section-label">Description</p>
+<p>This analysis shows the different methods used to book Annual Leave over a period of time. It is designed to help promote self-booking of leave via Employee Self Service.</p>
+<p class="pdf-section-label">Data Items</p>
+<table>
+<tbody>
+<tr class="odd">
+<td>Title</td>
+<td>Description</td>
+</tr>
+<tr class="even">
+<td>Total Booking Count</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Absence URPs</td>
+<td>Number of Annual Leave bookings made by Absence URPs</td>
+</tr>
+<tr class="even">
+<td>HR URPs</td>
+<td>Number of Annual Leave bookings made by HR URPs</td>
+</tr>
+<tr class="odd">
+<td>Payroll URPs</td>
+<td>Number of Annual Leave bookings made by Payroll URPs</td>
+</tr>
+<tr class="even">
+<td>Employee Self Service</td>
+<td>Number of Annual Leave bookings via Employee Self Service</td>
+</tr>
+<tr class="odd">
+<td>Manager, Supervisor and</td>
+<td>Number of Annual Leave bookings made via Manager, Supervisor</td>
+</tr>
+<tr class="even">
+<td>Administrator Self Service</td>
+<td>and Administrator Self Service</td>
+</tr>
+<tr class="odd">
+<td>Absence URPs %</td>
+<td>Number of Annual Leave bookings made by Absence URPs / Total Booking Count * 100</td>
+</tr>
+<tr class="even">
+<td>HR URPs %</td>
+<td>Number of Annual Leave bookings made by HR URPs / Total Booking Count * 100</td>
+</tr>
+<tr class="odd">
+<td>Payroll URPs %</td>
+<td>Number of Annual Leave bookings made by Payroll URPs / Total Booking Count * 100</td>
+</tr>
+<tr class="even">
+<td>Employee Self Service %</td>
+<td>Number of Annual Leave bookings made via Employee Self Service / Total Booking Count * 100</td>
+</tr>
+<tr class="odd">
+<td>Manager, Supervisor and</td>
+<td>Number of Annual Leave bookings made via Manager, Supervisor</td>
+</tr>
+<tr class="even">
+<td>Administrator Self Service %</td>
+<td>and Administrator Self Service / Total Booking Count * 100</td>
+</tr>
+</tbody></table>
+<p class="pdf-section-label">Prompts</p>
+<p>Organisation(s)</p>
+<p>Person Type</p>
+<p>Employee Person Type</p>
+<p>Annual Leave Booking Date Between</p>
+<p class="pdf-section-label">View Selectors</p>
+<p>Line Graph (Default)</p>
+<p>Bar Graph</p>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_016.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h2 id="approaching-half-or-nil-pay-tab">Approaching Half or Nil Pay Tab</h2>
-<p>Description</p>
-<p>This analysis returns employees approaching half or nil pay within a
-period selected by the user.</p>
-<p>The ‘Cumulative Calendar Days’ column returns the number of absence days
-for each assignment between (start of current absence -365) and current
-date.</p>
-<p>Prompts:</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis returns employees approaching half or nil pay within a period selected by the user.</p>
+<p>The ‘Cumulative Calendar Days’ column returns the number of absence days for each assignment between (start of current absence -365) and current date.</p>
+<p class="pdf-section-label">Prompts:</p>
 <p>Organisation(s)</p>
 <p>Staff Group(s)</p>
 <p>Assignment Category</p>
@@ -1041,168 +991,139 @@ date.</p>
 <p>Employee Number</p>
 <p>* Period Start Date</p>
 <p>* Period End Date</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Last Name</th>
-<th>Pay Scale</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Last Name</td>
+<td>Pay Scale</td>
+</tr>
+<tr class="even">
 <td>First Name</td>
 <td>Cumulative Calendar Days</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Title</td>
 <td>Absence Start Date</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Assignment Number</td>
 <td>OSP Half Rate Start Date</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Primary Assignment</td>
 <td>OSP Nil Rate Start Date</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Organisation</td>
 <td>Days to Half Pay</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Paypoint</td>
 <td>Days to Nil Pay</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Role</td>
 <td>Organisation Level 1-13</td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image16.png"
-style="width:6.26806in;height:1.75586in" /></p>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_017.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
 <h3 id="employees-approaching-half-or-nil-pay-emergency-osp-scheme">Employees Approaching Half or Nil Pay (Emergency OSP Scheme)</h3>
-<p>Description</p>
-<p>This analysis returns employees on the NHS Emergency OSP Scheme and
-approaching half or nil pay within a period selected by the user.</p>
-<p>The analysis can be used to identify when the full days entitlement
-should be extended. Users can refer to UN3012 for further guidance.</p>
-<p>Data Items / Example Screenshot</p>
-<p>This analysis is a copy of the original Approaching Half or Nil Pay
-analysis therefore the fields and example are the same with the only
-difference being that this analysis is restricted to those employees on
-the NHS Emergency OSP Scheme.</p>
+<p class="pdf-section-label">Description</p>
+<p>This analysis returns employees on the NHS Emergency OSP Scheme and approaching half or nil pay within a period selected by the user.</p>
+<p>The analysis can be used to identify when the full days entitlement should be extended. Users can refer to UN3012 for further guidance.</p>
+<p class="pdf-section-label">Data Items / Example Screenshot</p>
+<p>This analysis is a copy of the original Approaching Half or Nil Pay analysis therefore the fields and example are the same with the only difference being that this analysis is restricted to those employees on the NHS Emergency OSP Scheme.</p>
 <h2 id="spc-tab">SPC Tab</h2>
-<p>Description</p>
-<p>The Statistical Process Control (SPC) analysis enables users to monitor
-and manage sickness absence.</p>
-<p><strong>Notes:</strong></p>
-<p><strong>What does good look like?</strong> In this instance lower values are
-considered good.</p>
-<p><strong>Special Cause Improvement</strong> is defined as a trend of X (defined using
-the prompt) data points below the mean average OR X consecutively
-falling data points within the period.</p>
-<p><strong>Special Cause Concern</strong> is defined as a trend of X data points above
-the mean average OR X consecutively rising data points within the
-period. Only the last value of each trend is highlighted on the graph.</p>
-<p>Any data points outside the Upper and Lower Process Limits are also
-highlighted. Any values falling within the range are In Control
-variation. Any values falling outside the range are Out of Control
-variation.</p>
-<p>Standard deviation is a number used to tell how measurements for a group
-are spread out from the average (mean), or expected value. A low
-standard deviation means that most of the numbers are close to the
-average. A high standard deviation means that the numbers are more
-spread out.</p>
-<p>Further information on SPC Reporting within the NHS can be found
-<a href="https://www.employment-studies.co.uk/report-summaries/report-summary-measuring-and-monitoring-absence-work">here</a>.</p>
-<p>View Selectors:</p>
+<p class="pdf-section-label">Description</p>
+<p>The Statistical Process Control (SPC) analysis enables users to monitor and manage sickness absence.</p>
+<p>Notes:</p>
+<p>What does good look like? In this instance lower values are considered good.</p>
+<p>Special Cause Improvement is defined as a trend of X (defined using the prompt) data points below the mean average OR X consecutively falling data points within the period.</p>
+<p>Special Cause Concern is defined as a trend of X data points above the mean average OR X consecutively rising data points within the period. Only the last value of each trend is highlighted on the graph.</p>
+<p>Any data points outside the Upper and Lower Process Limits are also highlighted. Any values falling within the range are In Control variation. Any values falling outside the range are Out of Control variation.</p>
+<p>Standard deviation is a number used to tell how measurements for a group are spread out from the average (mean), or expected value. A low standard deviation means that most of the numbers are close to the average. A high standard deviation means that the numbers are more spread out.</p>
+<p>Further information on SPC Reporting within the NHS can be found <a href="https://www.employment-studies.co.uk/report-summaries/report-summary-measuring-and-monitoring-absence-work" target="_blank" rel="noopener">here</a>.</p>
+<p class="pdf-section-label">View Selectors:</p>
 <p>Graph (Default)</p>
 <p>Table</p>
-<p>Prompts:</p>
+<p class="pdf-section-label">Prompts:</p>
 <p>Absence Date Between</p>
 <p>Upper and Lower @ Sigma</p>
 <p>No. of data points to determine Special Variation</p>
 <p>Absence Target</p>
-<p>Data Items</p>
+<p class="pdf-section-label">Data Items</p>
 <table>
-<colgroup>
-<col style="width: 49%" />
-<col style="width: 50%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Title</th>
-<th>Description</th>
-</tr>
-</thead>
 <tbody>
 <tr class="odd">
+<td>Title</td>
+<td>Description</td>
+</tr>
+<tr class="even">
 <td>Month</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Measure</td>
 <td>Absence FTE %</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Mean</td>
 <td>Average Absence FTE % across the period</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Target</td>
 <td>User defined static value</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Lower Process Limit</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Upper Process Limit</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Above Upper Limit</td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Below Lower Limit</td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Standard Deviation</td>
-<td>Number used to tell how measurements for a group are spread out from
-the average (mean), or expected value.</td>
+<td>Number used to tell how measurements for a group are spread out from the average (mean), or expected value.</td>
+</tr>
+<tr class="odd">
+<td>Special Cause Concern</td>
+<td>Defined as a trend of X data points above the mean average OR X consecutively rising data points within the period.</td>
 </tr>
 <tr class="even">
-<td>Special Cause Concern</td>
-<td>Defined as a trend of X data points above the mean average OR X
-consecutively rising data points within the period.</td>
+<td>Special Cause Improvement</td>
+<td>Defined as a trend of X (defined using the</td>
 </tr>
 <tr class="odd">
-<td>Special Cause Improvement</td>
-<td>Defined as a trend of X (defined using the prompt) data points below
-the mean average OR X consecutively falling data points within the
-period.</td>
+<td></td>
+<td>prompt) data points below the mean average</td>
 </tr>
-</tbody>
-</table>
-
-<p>Example Screenshot</p>
-<p><img src="../25/media/image17.png"
-style="width:6.26806in;height:3.91736in" /></p>
+<tr class="even">
+<td></td>
+<td>OR X consecutively falling data points within</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>the period.</td>
+</tr>
+</tbody></table>
+<p class="pdf-section-label">Example Screenshot</p>
+<p class="pdf-screenshot"><img src="../media/ESR-NHS0247/img_018.png" alt="Example Screenshot" loading="lazy" style="max-width:100%;width:600px;height:auto;" /></p>
               
             </div>
           </div><footer>
     <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
-        
+        <a href="../Dashboard%20Index/index.html" class="btn btn-neutral float-left" title="Welcome to the ESRBI Online Dashboard Guide"><span class="icon icon-circle-arrow-left"></span> Previous</a>
         <a href="../Absence%20Dashboard/index.html" class="btn btn-neutral float-right" title="Absence Dashboard">Next <span class="icon icon-circle-arrow-right"></span></a>
     </div>
 
@@ -1226,7 +1147,7 @@ style="width:6.26806in;height:3.91736in" /></p>
   <span class="rst-current-version" data-toggle="rst-current-version">
     
     
-      
+      <span><a href="../Dashboard%20Index/index.html" style="color: #fcfcfc">&laquo; Previous</a></span>
     
     
       <span><a href="../Absence%20Dashboard/index.html" style="color: #fcfcfc">Next &raquo;</a></span>

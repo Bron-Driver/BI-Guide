@@ -213,3 +213,31 @@ td, th {
 li.unarchived-nav-item > a {
     opacity: 0.65;
 }
+
+/* PDF-synced BI Guide styles */
+.pdf-meta-bar {
+    background: #eef5fb;
+    border-left: 4px solid #2980b9;
+    padding: 8px 14px;
+    margin: 0 0 20px 0;
+    font-size: 13px;
+    color: #34495e;
+    border-radius: 2px;
+}
+.pdf-meta-bar a {
+    font-weight: 600;
+}
+.pdf-section-label {
+    color: #2980b9;
+    font-weight: 700;
+    font-size: 15px;
+    margin-top: 18px !important;
+    margin-bottom: 6px !important;
+}
+.pdf-screenshot img {
+    border: 1px solid #e1e4e5;
+    border-radius: 3px;
+    padding: 2px;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
